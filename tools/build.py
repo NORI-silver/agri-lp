@@ -8,6 +8,7 @@ import html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import store
 import pages as P  # noqa: E402
+import repair_request  # noqa: E402
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else "."
 SITE = "https://agri.shiokonbu.com"
@@ -24,7 +25,7 @@ def label(path):
     for slug, name in P.GUIDES:
         if path == f"guide/{slug}/":
             return name
-    return {"about/": "このサイトについて", "repair/": "機械修理さがし"}.get(path, "")
+    return {"about/": "このサイトについて", "repair/": "機械修理さがし", "repair/request/": "修理の相談を申し込む"}.get(path, "")
 
 
 def cards(items, prefix):
@@ -154,6 +155,7 @@ def main():
             html_text = html_text.replace("<section><h2>機種から探す", '<section id="machine"><h2>機種から探す')
             html_text = html_text.replace("<section><h2>困りごとから探す", '<section id="guide"><h2>困りごとから探す')
         open(out, "w", encoding="utf-8").write(html_text)
+    paths += repair_request.build(ROOT, page)
     paths += store.build(ROOT)
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
