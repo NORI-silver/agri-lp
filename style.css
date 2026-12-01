@@ -66,3 +66,20 @@ blockquote{margin:20px 0;padding:20px 24px;border-left:4px solid var(--accent);b
 section{scroll-margin-top:24px}
 @media(max-width:680px){.wrap{padding-left:18px;padding-right:18px}.hero{padding-top:32px}.hero h1 br{display:none}.flow{grid-template-columns:1fr}.flow li{padding:16px}.feature-card,.next-step{padding:20px}.actions{gap:10px}.button{font-size:15px;padding:12px 16px}header nav{font-size:13px;gap:10px 14px}.cards{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* 修理の申し込みフォーム（/repair/request/、tools/repair_request.py） */
+.rq fieldset{border:1px solid #dfe5d8;border-radius:14px;padding:14px 14px 18px;margin:0 0 16px;min-width:0}
+.rq legend{font-weight:800;padding:0 6px}
+.rq label{display:block;font-weight:700;margin:14px 0 4px}
+.rq label em{font-style:normal;font-size:.75rem;color:#fff;background:#2f6b2f;border-radius:999px;padding:1px 8px;margin-left:6px}
+.rq input,.rq select,.rq textarea{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:10px;border:1.5px solid #d6dccf;border-radius:10px;background:#fff}
+.rq textarea{min-height:110px}
+.rq .rq-choices{display:flex;flex-wrap:wrap;gap:8px}
+.rq .rq-choices label{font-weight:400;margin:0;border:1.5px solid #d6dccf;border-radius:999px;padding:6px 12px;display:flex;align-items:center;gap:6px}
+.rq input[type=radio],.rq input[type=checkbox]{display:inline;width:auto;margin:0}
+.rq .rq-agree{display:flex;gap:8px;align-items:flex-start;font-weight:400}
+.rq .rq-two{display:grid;gap:0 12px}
+@media(min-width:640px){.rq .rq-two{grid-template-columns:1fr 1fr}}
+.rq .rq-hp{position:absolute;left:-9999px;width:1px;height:1px}
+.rq button{margin-top:18px;width:100%}
+.rq .rq-msg{font-weight:700;margin-top:10px}
+.rq fieldset[disabled]{opacity:.6}
