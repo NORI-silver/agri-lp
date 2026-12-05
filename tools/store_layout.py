@@ -34,10 +34,12 @@ def render(root, path, title, content, policies):
 <title>{html.escape(title)}｜農産物と生産者のマッチング案内サイト</title>
 <meta name="description" content="農産物を探す人と生産者をつなぐ案内サイトです。用途・数量・規格・納品頻度などの希望を整理し、公式情報を比較して相談文を作成できます。現在の受付可否は各公式窓口で確認してください。">
 <meta name="theme-color" content="#203e32">
+<meta name="google-site-verification" content="MmM3OGz9LIPxBOmE4jR8GdP4vACP_FrchZwBLT3W0sM">
 <link rel="canonical" href="https://agri.shiokonbu.com/{path}">
 <meta name="robots" content="{robots}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{asset('/shop/store.css')}">
+<script src="/ga.js"></script>
 <script src="{asset('/shop/matching-core.js')}" defer></script>
 <script src="{asset('/shop/matching.js')}" defer></script>
 <script src="{asset('/shop/store.js')}" defer></script>
