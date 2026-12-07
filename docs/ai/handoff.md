@@ -3,6 +3,7 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
+- 2026-12-05 / Muse / [B] 食べチョク参照先126件を全削除（Nori指示）：matching.py の生成を止め、matching.js の文言も除去。あわせて公式サイトに卸・定期便の案内がある事業者22件を新規追加し、参照先は公式参照26件に（裏取りできなかった久松農園・博農の2件は見送り）。core テスト・seo_check・単体テスト合格。matching-browser.cjs は件数前提を26件に合わせて更新済みだが、実行確認はMac側の playwright 環境で要確認 / 本PR / ブラウザテストの実走確認
 - 2026-12-05 / Muse / [B] 計測タグの復旧：11/23の再設計で store_layout.py のheadから落ちていた Search Console 確認タグと ga.js を戻し、全24ページを再生成。トップに確認タグが戻り、GSCの所有権確認とGA4計測が再開するはず / 本PR / GSC側で所有権の再確認が通ったか後日チェック
 - 2026-12-01 / Claude / [E] 修理の申し込みフォーム /repair/request/ とメールのリンクを開く /go/ を追加（tools/repair_request.py）。受付のしくみは非公開の agri-db ops/repair-inbox/Code.gs（伏せて事業者へ→受けたときだけ個人情報）。API が空のあいだは準備中・noindex・リンクなし / 本PR / 専用Gmailでデプロイ後に API を入れ、/repair/ からの導線・プライバシー・フッターの「受付は準備中」を直す
 

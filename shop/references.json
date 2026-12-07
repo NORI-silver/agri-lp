@@ -130,3600 +130,744 @@
     "availability": "unknown"
   },
   {
-    "id": "tabechoku-25",
-    "name": "京都大原 つくだ農園",
-    "region": "京都府",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "有機野菜",
-    "locality": "京都市左京区",
-    "summary": "京都市左京区。取扱品目の例：有機野菜。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "京都府京都市左京区"
-      },
-      {
-        "field": "commodities",
-        "text": "有機野菜"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/25",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク",
-    "photo": "/shop/images/producers/25.jpg",
-    "photoSource": "https://www.villagetrust-tsukudafarm.com/",
-    "photoKind": "producer_official_site_scene",
-    "photoAlt": "農園の畑",
-    "photoWidth": 640,
-    "photoHeight": 480
-  },
-  {
-    "id": "tabechoku-29467",
-    "name": "NAKAO FARM",
-    "region": "佐賀県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "アスパラガス",
-    "locality": "武雄市",
-    "summary": "武雄市。取扱品目の例：アスパラガス。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "佐賀県武雄市"
-      },
-      {
-        "field": "commodities",
-        "text": "アスパラガス"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/29467",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-8",
-    "name": "自然栽培専門店「自然栽培園北村」",
-    "region": "佐賀県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "米",
-    "locality": "佐賀市",
-    "summary": "佐賀市。取扱品目の例：米。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "佐賀県佐賀市"
-      },
-      {
-        "field": "commodities",
-        "text": "米"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/8",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-24682",
-    "name": "AGRiOTA",
-    "region": "兵庫県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "米（蛇紋岩コシヒカリ）",
-    "locality": "養父市",
-    "summary": "兵庫県養父市産の蛇紋岩コシヒカリ「氷ノ山の恵み」。玄米や精米の案内がある。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "兵庫県養父市"
-      },
-      {
-        "field": "commodities",
-        "text": "米（蛇紋岩コシヒカリ）"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/24682",
-    "profileSource": "https://www.tabechoku.com/producers/24682/articles",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-28357",
-    "name": "Veggie",
-    "region": "兵庫県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "野菜",
-    "locality": null,
-    "summary": "兵庫県。取扱品目の例：野菜。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "野菜"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/28357",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-23397",
-    "name": "とまとや中村阮",
-    "region": "兵庫県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "トマト",
-    "locality": null,
-    "summary": "兵庫県。取扱品目の例：トマト。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "トマト"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/23397",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20272",
-    "name": "和田農園",
-    "region": "兵庫県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "玉ねぎ",
-    "locality": null,
-    "summary": "兵庫県。取扱品目の例：玉ねぎ。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "玉ねぎ"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20272",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-25104",
-    "name": "銀山博之",
-    "region": "兵庫県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "玉ねぎ・レタス・米",
-    "locality": "南あわじ市",
-    "summary": "南あわじ市。取扱品目の例：玉ねぎ・レタス・米。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "兵庫県南あわじ市"
-      },
-      {
-        "field": "commodities",
-        "text": "玉ねぎ・レタス・米"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/25104",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-25370",
-    "name": "とかち河田ファーム",
+    "id": "yoshihara",
+    "name": "株式会社吉原農場",
     "region": "北海道",
-    "categories": [],
-    "audiences": [],
+    "locality": "東神楽町",
+    "categories": [
+      "野菜",
+      "加工品"
+    ],
+    "audiences": [
+      "飲食店・事業者"
+    ],
     "frequency": [],
     "smallLot": null,
     "minimum": null,
-    "commodities": "野菜・キヌア",
-    "locality": "音更町",
-    "summary": "音更町。取扱品目の例：野菜・キヌア。",
+    "summary": "北海道東神楽町で4代続く農家で、キタノカオリ小麦100％の強力粉や雪アスパラ、春アスパラ、ジャガイモ、トウモロコシをベーカリーやレストランなど事業者向けに卸している。",
     "evidence": [
       {
-        "field": "locality",
-        "text": "北海道音更町"
+        "field": "audience",
+        "text": "公式サイトの「事業者の皆さまへ」で、収穫物を多数のベーカリーやレストランで利用と案内。"
       },
       {
         "field": "commodities",
-        "text": "野菜・キヌア"
+        "text": "「卸売り商品のご紹介」にキタノカオリ100、雪アスパラ、春アスパラ、トウモロコシ、ジャガイモを掲載。"
       }
     ],
-    "url": "https://www.tabechoku.com/producers/25370",
-    "profileSource": null,
-    "kind": "marketplace_reference",
+    "url": "https://corp.yoshiharafarm.com/",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
     "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
+    "permission": "not_obtained",
+    "availability": "unknown"
   },
   {
-    "id": "tabechoku-3078671",
-    "name": "合同会社 柏原農園",
-    "region": "北海道",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "花（デルフィニウム）",
-    "locality": "新ひだか町",
-    "summary": "新ひだか町で夫婦で切り花を栽培。青系のデルフィニウム（エラータム系）が出品例。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "北海道新ひだか町"
-      },
-      {
-        "field": "commodities",
-        "text": "花（デルフィニウム）"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3078671",
-    "profileSource": "https://www.tabechoku.com/producers/3078671",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-28505",
-    "name": "ヤマハン",
-    "region": "千葉県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "落花生・米",
-    "locality": null,
-    "summary": "落花生と米の専門卸。千葉県産の大粒落花生「おおまさり」などを扱う。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "落花生・米"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/28505",
-    "profileSource": "https://www.yamahan.com/%E5%95%86%E5%93%81%E4%B8%80%E8%A6%A7/",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-25163",
-    "name": "上尚みかん畑",
-    "region": "和歌山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "みかん",
-    "locality": null,
-    "summary": "和歌山県。取扱品目の例：みかん。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "みかん"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/25163",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-24297",
-    "name": "上野山翔史(福扇水産)",
-    "region": "和歌山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "しらす",
-    "locality": "有田市",
-    "summary": "有田市。取扱品目の例：しらす。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "和歌山県有田市"
-      },
-      {
-        "field": "commodities",
-        "text": "しらす"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/24297",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク",
-    "photo": "/shop/images/producers/24297.jpg",
-    "photoSource": "https://www.fukusensuisan.com/fukusensuisansyokai",
-    "photoKind": "producer_official_site_scene",
-    "photoAlt": "しらすの加工設備",
-    "photoWidth": 300,
-    "photoHeight": 200
-  },
-  {
-    "id": "tabechoku-23256",
-    "name": "小澤農場",
-    "region": "和歌山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "みかん",
-    "locality": "有田郡",
-    "summary": "有田郡。取扱品目の例：みかん。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "和歌山県有田郡"
-      },
-      {
-        "field": "commodities",
-        "text": "みかん"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/23256",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-22777",
-    "name": "木村農園(和歌山県)",
-    "region": "和歌山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "果物",
-    "locality": "紀の川市",
-    "summary": "紀の川市。取扱品目の例：果物。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "和歌山県紀の川市"
-      },
-      {
-        "field": "commodities",
-        "text": "果物"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22777",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3078507",
-    "name": "杉戸いちご農園",
-    "region": "埼玉県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "いちご",
-    "locality": "杉戸町",
-    "summary": "杉戸町。取扱品目の例：いちご。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "埼玉県杉戸町"
-      },
-      {
-        "field": "commodities",
-        "text": "いちご"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3078507",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク",
-    "photo": "/shop/images/producers/3078507.jpg",
-    "photoSource": "https://www.meisterwerk-jp.com/",
-    "photoKind": "producer_official_site_scene",
-    "photoAlt": "ハウスで栽培中のいちご",
-    "photoWidth": 640,
-    "photoHeight": 360
-  },
-  {
-    "id": "tabechoku-22728",
-    "name": "真心農園",
-    "region": "埼玉県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "いちご",
-    "locality": "東松山市",
-    "summary": "東松山市。取扱品目の例：いちご。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "埼玉県東松山市"
-      },
-      {
-        "field": "commodities",
-        "text": "いちご"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22728",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3078664",
-    "name": "青空えむふぁーむ",
-    "region": "埼玉県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "いちじく・野菜・金ごま",
-    "locality": "加須市",
-    "summary": "加須市でいちじくや野菜を育てる。金ごまも出品している。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "埼玉県加須市"
-      },
-      {
-        "field": "commodities",
-        "text": "いちじく・野菜・金ごま"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3078664",
-    "profileSource": "https://www.tabechoku.com/products/296110",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-27958",
-    "name": "やまとファームJapan",
-    "region": "奈良県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "キウイ",
-    "locality": "宇陀市",
-    "summary": "宇陀市。取扱品目の例：キウイ。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "奈良県宇陀市"
-      },
-      {
-        "field": "commodities",
-        "text": "キウイ"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/27958",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3077607",
-    "name": "BERRY FARM",
-    "region": "宮崎県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "有機農産物",
-    "locality": null,
-    "summary": "宮崎県。取扱品目の例：有機農産物。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "有機農産物"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3077607",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-21725",
-    "name": "てづか農園",
-    "region": "宮崎県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "野菜",
-    "locality": null,
-    "summary": "宮崎県。取扱品目の例：野菜。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "野菜"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/21725",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-26502",
-    "name": "大野農園",
-    "region": "宮崎県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "いちご",
-    "locality": "宮崎市田野町",
-    "summary": "宮崎市田野町のいちご農園。「おおきみ」や白いいちご「天使のいちご」を育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "宮崎県宮崎市田野町"
-      },
-      {
-        "field": "commodities",
-        "text": "いちご"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/26502",
-    "profileSource": "https://www.tabechoku.com/producers/26502",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-26755",
-    "name": "星農園",
-    "region": "宮崎県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "きゅうり",
-    "locality": "延岡市",
-    "summary": "延岡市で、地下からくみ上げた水を使ってきゅうりを育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "宮崎県延岡市"
-      },
-      {
-        "field": "commodities",
-        "text": "きゅうり"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/26755",
-    "profileSource": "https://www.tabechoku.com/producers/26755",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-21261",
-    "name": "聖徳丸",
-    "region": "富山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "天然魚介類",
-    "locality": "朝日町",
-    "summary": "朝日町。取扱品目の例：天然魚介類。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "富山県朝日町"
-      },
-      {
-        "field": "commodities",
-        "text": "天然魚介類"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/21261",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20000",
-    "name": "マルヘイ農園",
-    "region": "山形県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "米",
-    "locality": null,
-    "summary": "山形県。取扱品目の例：米。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "米"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20000",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-26048",
-    "name": "羽柴果樹園",
-    "region": "山形県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "果物",
-    "locality": null,
-    "summary": "山形県。取扱品目の例：果物。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "果物"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/26048",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3078043",
-    "name": "【南アルプス】ベリーファーム",
-    "region": "山梨県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "桃・さくらんぼ・すもも・ブルーベリー",
-    "locality": "昭和町",
-    "summary": "南アルプスで、桃、さくらんぼ、すもも、ブルーベリーなどの果実を育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "山梨県昭和町"
-      },
-      {
-        "field": "commodities",
-        "text": "桃・さくらんぼ・すもも・ブルーベリー"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3078043",
-    "profileSource": "https://www.tabechoku.com/producers/3078043",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-22366",
-    "name": "きくらげ本舗 三善",
-    "region": "岐阜県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "きくらげ",
-    "locality": "岐南町",
-    "summary": "岐南町。取扱品目の例：きくらげ。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "岐阜県岐南町"
-      },
-      {
-        "field": "commodities",
-        "text": "きくらげ"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22366",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-28696",
-    "name": "神の使い EGG&HONEY 古代蜜蜂園",
-    "region": "岡山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "はちみつ・卵",
-    "locality": null,
-    "summary": "岡山県。取扱品目の例：はちみつ・卵。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "はちみつ・卵"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/28696",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20680",
-    "name": "Mueller's Farm ムラーズファーム",
-    "region": "島根県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "有機野菜",
-    "locality": null,
-    "summary": "島根県。取扱品目の例：有機野菜。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "有機野菜"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20680",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20441",
-    "name": "とびしま農園",
-    "region": "広島県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "レモン",
-    "locality": null,
-    "summary": "広島県。取扱品目の例：レモン。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "レモン"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20441",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-25606",
-    "name": "新口農園",
-    "region": "愛媛県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "柑橘",
-    "locality": null,
-    "summary": "愛媛県。取扱品目の例：柑橘。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "柑橘"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/25606",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-27910",
-    "name": "藤鶴青果",
-    "region": "愛媛県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "果物",
-    "locality": "新居浜市",
-    "summary": "新居浜市。取扱品目の例：果物。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "愛媛県新居浜市"
-      },
-      {
-        "field": "commodities",
-        "text": "果物"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/27910",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-22769",
-    "name": "株式会社 こまがた農園",
-    "region": "新潟県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "米",
-    "locality": "南魚沼市",
-    "summary": "南魚沼市。取扱品目の例：米。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "新潟県南魚沼市"
-      },
-      {
-        "field": "commodities",
-        "text": "米"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22769",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20383",
-    "name": "那須だんごろ山のましこさん",
-    "region": "栃木県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "トマト・葉物",
-    "locality": null,
-    "summary": "栃木県。取扱品目の例：トマト・葉物。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "トマト・葉物"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20383",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-29089",
-    "name": "椛島農園",
-    "region": "熊本県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "米・卵・野菜",
-    "locality": "南阿蘇村",
-    "summary": "南阿蘇村。取扱品目の例：米・卵・野菜。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "熊本県南阿蘇村"
-      },
-      {
-        "field": "commodities",
-        "text": "米・卵・野菜"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/29089",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-29080",
-    "name": "鈴木みかん園",
-    "region": "神奈川県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "みかん",
-    "locality": null,
-    "summary": "神奈川県。取扱品目の例：みかん。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "みかん"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/29080",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-26116",
-    "name": "(株)田村農場",
-    "region": "福岡県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "米",
-    "locality": "築上郡",
-    "summary": "福岡県築上郡で、家族三世代が米を育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "福岡県築上郡"
-      },
-      {
-        "field": "commodities",
-        "text": "米"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/26116",
-    "profileSource": "https://www.tabechoku.com/producers/26116/posts",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-22032",
-    "name": "コロコロ梨工房",
-    "region": "福岡県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "梨",
-    "locality": null,
-    "summary": "福岡県。取扱品目の例：梨。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "梨"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22032",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20628",
-    "name": "川村菜園",
-    "region": "福岡県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "トマト",
-    "locality": "嘉麻市",
-    "summary": "嘉麻市。取扱品目の例：トマト。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "福岡県嘉麻市"
-      },
-      {
-        "field": "commodities",
-        "text": "トマト"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20628",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-27800",
-    "name": "かがやきいちご園",
-    "region": "群馬県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "いちご",
-    "locality": null,
-    "summary": "群馬県。取扱品目の例：いちご。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "いちご"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/27800",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-23185",
-    "name": "やわらぎファーム",
-    "region": "茨城県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "ブルーベリー・りんご",
-    "locality": "小美玉市",
-    "summary": "小美玉市。取扱品目の例：ブルーベリー・りんご。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "茨城県小美玉市"
-      },
-      {
-        "field": "commodities",
-        "text": "ブルーベリー・りんご"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/23185",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-23355",
-    "name": "七会きのこセンター",
-    "region": "茨城県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "きのこ",
-    "locality": "城里町",
-    "summary": "城里町。取扱品目の例：きのこ。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "茨城県城里町"
-      },
-      {
-        "field": "commodities",
-        "text": "きのこ"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/23355",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-22683",
-    "name": "二川農園",
-    "region": "茨城県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "さつまいも・干し芋",
-    "locality": null,
-    "summary": "茨城県。取扱品目の例：さつまいも・干し芋。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "さつまいも・干し芋"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22683",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-22955",
-    "name": "市川蓮根",
-    "region": "茨城県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "れんこん",
-    "locality": "土浦市",
-    "summary": "土浦市。取扱品目の例：れんこん。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "茨城県土浦市"
-      },
-      {
-        "field": "commodities",
-        "text": "れんこん"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22955",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-24207",
-    "name": "常陸農園",
-    "region": "茨城県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "干し芋",
-    "locality": null,
-    "summary": "茨城県。取扱品目の例：干し芋。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "干し芋"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/24207",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-25151",
-    "name": "晴れ晴れファーム",
-    "region": "茨城県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "野菜・にんにく・とうもろこし",
-    "locality": "水戸市",
-    "summary": "水戸市。取扱品目の例：野菜・にんにく・とうもろこし。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "茨城県水戸市"
-      },
-      {
-        "field": "commodities",
-        "text": "野菜・にんにく・とうもろこし"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/25151",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-25492",
-    "name": "檜山いちご園",
-    "region": "茨城県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "いちご",
-    "locality": "常陸太田市",
-    "summary": "常陸太田市。取扱品目の例：いちご。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "茨城県常陸太田市"
-      },
-      {
-        "field": "commodities",
-        "text": "いちご"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/25492",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-22662",
-    "name": "海老澤栗園",
-    "region": "茨城県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "栗",
-    "locality": null,
-    "summary": "茨城県。取扱品目の例：栗。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "栗"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22662",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20660",
-    "name": "SEVEN BOWLs",
-    "region": "長野県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "サラダ用葉野菜・花",
-    "locality": "中野市",
-    "summary": "長野県中野市で花を生産。ルッコラやレタスなどを組み合わせたサラダセットも手がける。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "長野県中野市"
-      },
-      {
-        "field": "commodities",
-        "text": "サラダ用葉野菜・花"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20660",
-    "profileSource": "https://www.tabechoku.com/producers/nagano?page=5",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20150",
-    "name": "のらくら農場",
-    "region": "長野県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "多品種野菜",
-    "locality": "南佐久郡",
-    "summary": "南佐久郡。取扱品目の例：多品種野菜。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "長野県南佐久郡"
-      },
-      {
-        "field": "commodities",
-        "text": "多品種野菜"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20150",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク",
-    "photo": "/shop/images/producers/20150.jpg",
-    "photoSource": "https://www.norakuranoujyou.com/aboutus",
-    "photoKind": "producer_official_site_scene",
-    "photoAlt": "冬の農場風景",
-    "photoWidth": 640,
-    "photoHeight": 480
-  },
-  {
-    "id": "tabechoku-20911",
-    "name": "ハヤシファーム",
-    "region": "長野県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "豚肉",
-    "locality": "飯田市",
-    "summary": "飯田市。取扱品目の例：豚肉。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "長野県飯田市"
-      },
-      {
-        "field": "commodities",
-        "text": "豚肉"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20911",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-22325",
-    "name": "信州MIYAFARM",
-    "region": "長野県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "卵",
-    "locality": "小川村",
-    "summary": "小川村の養鶏農家。飼料は長野県産の原料を中心に選び、品種の異なる鶏の卵を混ぜて発送する。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "長野県小川村"
-      },
-      {
-        "field": "commodities",
-        "text": "卵"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22325",
-    "profileSource": "https://www.tabechoku.com/producers/22325",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-21528",
-    "name": "安曇野ファミリー農産",
-    "region": "長野県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "りんご・果物",
-    "locality": null,
-    "summary": "長野県。取扱品目の例：りんご・果物。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "りんご・果物"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/21528",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-25666",
-    "name": "(株)のざわりんごえん",
+    "id": "kashiwazaki",
+    "name": "有限会社柏崎青果",
     "region": "青森県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "りんご",
-    "locality": null,
-    "summary": "青森県。取扱品目の例：りんご。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "りんご"
-      }
+    "categories": [
+      "野菜",
+      "加工品"
     ],
-    "url": "https://www.tabechoku.com/producers/25666",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20198",
-    "name": "SKOS合同会社",
-    "region": "青森県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "自然栽培野菜",
-    "locality": null,
-    "summary": "青森県。取扱品目の例：自然栽培野菜。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "自然栽培野菜"
-      }
+    "audiences": [
+      "飲食店・事業者"
     ],
-    "url": "https://www.tabechoku.com/producers/20198",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-23552",
-    "name": "イチヤマジュウ塩越商店",
-    "region": "青森県",
-    "categories": [],
-    "audiences": [],
     "frequency": [],
-    "smallLot": null,
+    "smallLot": true,
     "minimum": null,
-    "commodities": "ほたて",
-    "locality": "平内町",
-    "summary": "平内町。取扱品目の例：ほたて。",
+    "summary": "青森県産のにんにく、長芋、ごぼうなどを扱い、商社や食品卸、外食・中食産業向けに卸販売を行っている。既存商品は全て卸売り可能としている。",
     "evidence": [
       {
-        "field": "locality",
-        "text": "青森県平内町"
+        "field": "smallLot",
+        "text": "「お取引方法について」で小容量・大容量・小ロット・大ロットまで対応可能、直接取引も相談可と案内。"
       },
       {
-        "field": "commodities",
-        "text": "ほたて"
+        "field": "audience",
+        "text": "外食・中食産業の業務用商品として、青森県産おいらせにんにく、長芋、野菜パウダー、乾燥チップ等を掲載。"
       }
     ],
-    "url": "https://www.tabechoku.com/producers/23552",
-    "profileSource": null,
-    "kind": "marketplace_reference",
+    "url": "https://kashiwazakiseika.com/business/wholesale/",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
     "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
+    "permission": "not_obtained",
+    "availability": "unknown"
   },
   {
-    "id": "tabechoku-21056",
-    "name": "五代目わさび師『坂ぐち』",
-    "region": "静岡県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "わさび",
-    "locality": null,
-    "summary": "静岡県。取扱品目の例：わさび。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "わさび"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/21056",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-23258",
-    "name": "栄ちゃんファーム",
-    "region": "静岡県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "トマト",
-    "locality": "下田市",
-    "summary": "下田市。取扱品目の例：トマト。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "静岡県下田市"
-      },
-      {
-        "field": "commodities",
-        "text": "トマト"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/23258",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20241",
-    "name": "森木農園",
-    "region": "静岡県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "いちご・茶・メロン",
-    "locality": "牧之原市",
-    "summary": "牧之原市。取扱品目の例：いちご・茶・メロン。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "静岡県牧之原市"
-      },
-      {
-        "field": "commodities",
-        "text": "いちご・茶・メロン"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20241",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-23138",
-    "name": "果樹園 Nishimura",
-    "region": "高知県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "ぽんかん",
-    "locality": "須崎市",
-    "summary": "須崎市。取扱品目の例：ぽんかん。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "高知県須崎市"
-      },
-      {
-        "field": "commodities",
-        "text": "ぽんかん"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/23138",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-23676",
-    "name": "うとさんち",
-    "region": "鹿児島県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "とうもろこし・さつまいも",
-    "locality": null,
-    "summary": "鹿児島県。取扱品目の例：とうもろこし・さつまいも。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "とうもろこし・さつまいも"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/23676",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-21656",
-    "name": "てらすファーム",
-    "region": "鹿児島県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "さつまいも",
-    "locality": null,
-    "summary": "鹿児島県。取扱品目の例：さつまいも。",
-    "evidence": [
-      {
-        "field": "commodities",
-        "text": "さつまいも"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/21656",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-26353",
-    "name": "氏家ファーム",
-    "region": "香川県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "アスパラガス、トウモロコシ、ブロッコリー",
-    "locality": "仲多度郡まんのう町",
-    "summary": "アスパラガスやスイートコーン、ブロッコリーなど、収穫期の異なる野菜を育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "香川県仲多度郡まんのう町"
-      },
-      {
-        "field": "commodities",
-        "text": "アスパラガス、トウモロコシ、ブロッコリー"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/26353",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3079503",
-    "name": "高山農園",
-    "region": "福井県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "米",
-    "locality": "越前市",
-    "summary": "越前市で米づくりに取り組む農園。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "福井県越前市"
-      },
-      {
-        "field": "commodities",
-        "text": "米"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3079503",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-21682",
-    "name": "Peace of Farm",
-    "region": "香川県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "季節野菜、漬物、味噌",
-    "locality": "仲多度郡まんのう町",
-    "summary": "季節の野菜に加え、漬物や味噌などの加工品も手がける。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "香川県仲多度郡まんのう町"
-      },
-      {
-        "field": "commodities",
-        "text": "季節野菜、漬物、味噌"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/21682",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-28039",
-    "name": "フジカワ果樹園",
-    "region": "香川県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "みかん、しらぬひ、甘夏、レモン",
-    "locality": "観音寺市",
-    "summary": "しらぬひ、甘夏、レモンなど、みかん以外の柑橘も育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "香川県観音寺市"
-      },
-      {
-        "field": "commodities",
-        "text": "みかん、しらぬひ、甘夏、レモン"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/28039",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-27784",
-    "name": "井下とまと園",
-    "region": "香川県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "フルーツトマト",
-    "locality": "観音寺市",
-    "summary": "フィルム農法でフルーツトマトを育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "香川県観音寺市"
-      },
-      {
-        "field": "commodities",
-        "text": "フルーツトマト"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/27784",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20882",
-    "name": "農家-Sanukifuji",
-    "region": "香川県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "アスパラガス",
-    "locality": "丸亀市飯野町",
-    "summary": "香川のアスパラガス品種「さぬきのめざめ」を育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "香川県丸亀市飯野町"
-      },
-      {
-        "field": "commodities",
-        "text": "アスパラガス"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20882",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-23746",
-    "name": "ふつうファーム",
-    "region": "香川県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "菊芋、にんにく、レタス、じゃがいも",
-    "locality": "さぬき市昭和",
-    "summary": "菊芋やにんにくなどを家族で育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "香川県さぬき市昭和"
-      },
-      {
-        "field": "commodities",
-        "text": "菊芋、にんにく、レタス、じゃがいも"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/23746",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-28136",
-    "name": "山本大志郎",
-    "region": "香川県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "アスパラガス、ブロッコリー",
-    "locality": "仲多度郡まんのう町",
-    "summary": "やまもと農園として、アスパラガスとブロッコリーを栽培。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "香川県仲多度郡まんのう町"
-      },
-      {
-        "field": "commodities",
-        "text": "アスパラガス、ブロッコリー"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/28136",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3077301",
-    "name": "TAGATAME〖タガタメ〗",
-    "region": "香川県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "野菜、ハーブ、エディブルフラワー",
-    "locality": "さぬき市",
-    "summary": "露地の畑で野菜やハーブ、食べられる花を育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "香川県さぬき市"
-      },
-      {
-        "field": "commodities",
-        "text": "野菜、ハーブ、エディブルフラワー"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3077301",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-27026",
-    "name": "二代目市川農園",
-    "region": "山形県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "さくらんぼ、桃、りんご、ラ・フランス、米",
-    "locality": "天童市",
-    "summary": "家族で果樹と米を栽培。さくらんぼや桃などは収穫した日の箱詰めを大切にしている。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "山形県天童市"
-      },
-      {
-        "field": "commodities",
-        "text": "さくらんぼ、桃、りんご、ラ・フランス、米"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/27026",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20192",
-    "name": "東御こもだ果樹園",
-    "region": "長野県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "ぶどう（巨峰、シャインマスカット等）",
-    "locality": "東御市",
-    "summary": "巨峰やシャインマスカットなど複数の品種を育てるぶどう園。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "長野県東御市"
-      },
-      {
-        "field": "commodities",
-        "text": "ぶどう（巨峰、シャインマスカット等）"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20192",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク",
-    "photo": "/shop/images/producers/20192.jpg",
-    "photoSource": "https://kyoho.jp/contents/local",
-    "photoKind": "producer_official_site_scene",
-    "photoAlt": "栽培中のぶどう棚",
-    "photoWidth": 640,
-    "photoHeight": 361
-  },
-  {
-    "id": "tabechoku-27095",
-    "name": "阿南農園",
-    "region": "大分県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "ミニトマト・なす・スイートコーン",
-    "locality": "竹田市",
-    "summary": "竹田市で季節ごとに野菜を栽培。地元で手に入る有機資材を使い、軽トラックでの市内販売も案内している。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "大分県竹田市"
-      },
-      {
-        "field": "commodities",
-        "text": "ミニトマト・なす・スイートコーン"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/27095",
-    "profileSource": "https://www.tabechoku.com/producers/27095",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-28188",
-    "name": "タンポポ農園食べチョク店",
-    "region": "岡山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "ぶどう・ブルーベリー・米",
-    "locality": "岡山市",
-    "summary": "シャインマスカットとゴールドフィンガーが代表品種。ブルーベリーや米も育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "岡山県岡山市"
-      },
-      {
-        "field": "commodities",
-        "text": "ぶどう・ブルーベリー・米"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/28188",
-    "profileSource": "https://www.tabechoku.com/producers/28188",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-29035",
-    "name": "ミサトファーム",
-    "region": "福島県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "フルーツトマト",
-    "locality": "会津美里町",
-    "summary": "フルーツトマト専業。枝についたまま完熟させる「美健トマト」シリーズを手がける。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "福島県会津美里町"
-      },
-      {
-        "field": "commodities",
-        "text": "フルーツトマト"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/29035",
-    "profileSource": "https://www.tabechoku.com/producers/29035",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-26503",
-    "name": "月木農園（つきもくのうえん）",
-    "region": "青森県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "ミニトマト",
-    "locality": "階上町",
-    "summary": "階上町。取扱品目の例：ミニトマト。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "青森県階上町"
-      },
-      {
-        "field": "commodities",
-        "text": "ミニトマト"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/26503",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-26870",
-    "name": "ツジファーム",
-    "region": "山梨県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "ぶどう",
-    "locality": "山梨市",
-    "summary": "山梨市。取扱品目の例：ぶどう。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "山梨県山梨市"
-      },
-      {
-        "field": "commodities",
-        "text": "ぶどう"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/26870",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-22337",
-    "name": "みずたま農園製茶場",
-    "region": "静岡県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "茶",
-    "locality": "牧之原市",
-    "summary": "牧之原市。取扱品目の例：茶。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "静岡県牧之原市"
-      },
-      {
-        "field": "commodities",
-        "text": "茶"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22337",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク",
-    "photo": "/shop/images/producers/22337.jpg",
-    "photoSource": "https://mizutama-teafarm.com/blogs/oshirase/shincha-start-2026",
-    "photoKind": "producer_official_site_scene",
-    "photoAlt": "新茶の畑",
-    "photoWidth": 640,
-    "photoHeight": 427
-  },
-  {
-    "id": "tabechoku-24821",
-    "name": "南の果樹園ニュウズ",
-    "region": "愛媛県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "みかん・柑橘",
-    "locality": "西宇和郡",
-    "summary": "西宇和郡。取扱品目の例：みかん・柑橘。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "愛媛県西宇和郡"
-      },
-      {
-        "field": "commodities",
-        "text": "みかん・柑橘"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/24821",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3078876",
-    "name": "丸六穂高わさび問屋",
-    "region": "長野県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "わさび",
-    "locality": "安曇野市",
-    "summary": "1900年創業。安曇野・穂高と松本の湧水でわさびを育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "長野県安曇野市"
-      },
-      {
-        "field": "commodities",
-        "text": "わさび"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3078876",
-    "profileSource": "https://www.tabechoku.com/producers/3078876",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-22916",
-    "name": "奈良いちご園",
-    "region": "奈良県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "いちご",
-    "locality": "北葛城郡",
-    "summary": "北葛城郡。取扱品目の例：いちご。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "奈良県北葛城郡"
-      },
-      {
-        "field": "commodities",
-        "text": "いちご"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22916",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3078052",
-    "name": "横山ファーム",
-    "region": "埼玉県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "固定種野菜",
-    "locality": "狭山市",
-    "summary": "狭山市。取扱品目の例：固定種野菜。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "埼玉県狭山市"
-      },
-      {
-        "field": "commodities",
-        "text": "固定種野菜"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3078052",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-26913",
-    "name": "石垣島新鮮野菜きまぐれ〜kimagure〜",
-    "region": "沖縄県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "パイナップル・マンゴー",
-    "locality": "石垣市",
-    "summary": "石垣市。取扱品目の例：パイナップル・マンゴー。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "沖縄県石垣市"
-      },
-      {
-        "field": "commodities",
-        "text": "パイナップル・マンゴー"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/26913",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3079060",
-    "name": "農園紀の国/kinokunifarm",
-    "region": "和歌山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "マスクメロン・いちご",
-    "locality": "御坊市",
-    "summary": "御坊市でマスクメロンを育てる。メロン狩りやいちご狩りも行う観光農園。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "和歌山県御坊市"
-      },
-      {
-        "field": "commodities",
-        "text": "マスクメロン・いちご"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3079060",
-    "profileSource": "https://kinokunifarm.jp/melon/",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3079009",
-    "name": "ウエヒラファーム",
-    "region": "奈良県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "すいか",
-    "locality": "五條市",
-    "summary": "五條市。取扱品目の例：すいか。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "奈良県五條市"
-      },
-      {
-        "field": "commodities",
-        "text": "すいか"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3079009",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-24981",
-    "name": "村垣農園",
-    "region": "和歌山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "桃",
-    "locality": "紀の川市",
-    "summary": "紀の川市。取扱品目の例：桃。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "和歌山県紀の川市"
-      },
-      {
-        "field": "commodities",
-        "text": "桃"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/24981",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-25055",
-    "name": "西表ジャングルファーム",
-    "region": "沖縄県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "マイヤーレモン・バナナ・パパイヤ",
-    "locality": "八重山郡竹富町",
-    "summary": "八重山郡竹富町。取扱品目の例：マイヤーレモン・バナナ・パパイヤ。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "沖縄県八重山郡竹富町"
-      },
-      {
-        "field": "commodities",
-        "text": "マイヤーレモン・バナナ・パパイヤ"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/25055",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-24382",
-    "name": "軽井沢いちご工房",
-    "region": "長野県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "夏秋いちご",
-    "locality": "軽井沢町",
-    "summary": "軽井沢町。取扱品目の例：夏秋いちご。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "長野県軽井沢町"
-      },
-      {
-        "field": "commodities",
-        "text": "夏秋いちご"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/24382",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク",
-    "photo": "/shop/images/producers/24382.jpg",
-    "photoSource": "https://www.karuizawa-ichigo.com/%E8%BE%B2%E5%9C%92%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
-    "photoKind": "producer_official_site_scene",
-    "photoAlt": "いちご栽培のハウス",
-    "photoWidth": 623,
-    "photoHeight": 480
-  },
-  {
-    "id": "tabechoku-20771",
-    "name": "白山堂",
-    "region": "石川県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "イワナ・ニジマス",
-    "locality": "白山市",
-    "summary": "白山の淡水養魚場。イワナやニジマスの養殖だけでなく、川魚の調理・加工も手がける。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "石川県白山市"
-      },
-      {
-        "field": "commodities",
-        "text": "イワナ・ニジマス"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20771",
-    "profileSource": "https://www.tabechoku.com/producers/20771",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-24149",
-    "name": "鳥好",
-    "region": "和歌山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "地鶏",
-    "locality": "御坊市",
-    "summary": "御坊市。取扱品目の例：地鶏。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "和歌山県御坊市"
-      },
-      {
-        "field": "commodities",
-        "text": "地鶏"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/24149",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20436",
-    "name": "山和農園",
-    "region": "佐賀県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "梨・ぶどう",
-    "locality": "伊万里市南波多町",
-    "summary": "伊万里市南波多町の果樹園。山を開いた祖父の代から三世代で梨やぶどうを育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "佐賀県伊万里市南波多町"
-      },
-      {
-        "field": "commodities",
-        "text": "梨・ぶどう"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20436",
-    "profileSource": "https://www.tabechoku.com/producers?form=search_bar&label_ids%5B%5D=82&page=71",
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-24105",
-    "name": "COCOSATO（ココサト）",
-    "region": "山形県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "野菜、山菜、じゅんさい",
-    "locality": "酒田市",
-    "summary": "鳥海山麓で採れる山菜やじゅんさい、野菜を扱う。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "山形県酒田市"
-      },
-      {
-        "field": "commodities",
-        "text": "野菜、山菜、じゅんさい"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/24105",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-25097",
-    "name": "岩原農園",
-    "region": "岡山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "ぶどう",
-    "locality": "高梁市",
-    "summary": "祖父母の代からピオーネなどのぶどうを栽培。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "岡山県高梁市"
-      },
-      {
-        "field": "commodities",
-        "text": "ぶどう"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/25097",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-26148",
-    "name": "ファームトピア",
-    "region": "北海道",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": null,
-    "locality": "磯谷郡蘭越町",
-    "summary": "蘭越町を拠点とする農園。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "北海道磯谷郡蘭越町"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/26148",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-28452",
-    "name": "折尾茶園",
-    "region": "鹿児島県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "知覧茶",
-    "locality": "鹿児島市",
-    "summary": "三代続く茶園。知覧茶の深蒸し煎茶を手がける。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "鹿児島県鹿児島市"
-      },
-      {
-        "field": "commodities",
-        "text": "知覧茶"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/28452",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-24882",
-    "name": "長岡ファーム",
-    "region": "山形県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "さくらんぼ、りんご、とうもろこし",
-    "locality": "寒河江市",
-    "summary": "月山麓の雪解け水を利用し、さくらんぼ、りんご、とうもろこしを栽培。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "山形県寒河江市"
-      },
-      {
-        "field": "commodities",
-        "text": "さくらんぼ、りんご、とうもろこし"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/24882",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-23136",
-    "name": "くらます農園",
-    "region": "鳥取県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "梨",
-    "locality": "倉吉市",
-    "summary": "倉吉の山あいで土づくりを重視し、梨を育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "鳥取県倉吉市"
-      },
-      {
-        "field": "commodities",
-        "text": "梨"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/23136",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3079138",
-    "name": "山梨中村屋　中村ブドウ農園",
-    "region": "山梨県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "ぶどう",
-    "locality": "笛吹市",
-    "summary": "笛吹市で60年以上ぶどう栽培を続ける農園。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "山梨県笛吹市"
-      },
-      {
-        "field": "commodities",
-        "text": "ぶどう"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3079138",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20510",
-    "name": "米農家　仁左ェ門",
+    "id": "baba",
+    "name": "馬場農園",
     "region": "岩手県",
-    "categories": [],
-    "audiences": [],
+    "locality": "北上市",
+    "categories": [
+      "野菜"
+    ],
+    "audiences": [
+      "飲食店・事業者",
+      "家庭用"
+    ],
     "frequency": [],
     "smallLot": null,
     "minimum": null,
-    "commodities": "米",
-    "locality": "滝沢市",
-    "summary": "アイガモを田に放すアイガモ農法で米を育てる。",
+    "summary": "かぼちゃ、雪下にんじん、小菊、小麦などを栽培し、企業向けの業務用出荷を中心に、自社ECサイトを通じて個人向け販売も行っている。ロット・納期・品目の相談に応じている。",
     "evidence": [
       {
-        "field": "locality",
-        "text": "岩手県滝沢市"
+        "field": "commodities",
+        "text": "「サービス」ページで栽培作目としてかぼちゃ、雪下にんじん、小菊、小麦を掲載。"
       },
       {
-        "field": "commodities",
-        "text": "米"
+        "field": "audience",
+        "text": "企業向け業務用出荷を中心とし個人にも販売、ロット・納期・品目は問い合わせ相談可と案内。"
       }
     ],
-    "url": "https://www.tabechoku.com/producers/20510",
-    "profileSource": null,
-    "kind": "marketplace_reference",
+    "url": "https://www.creacrops.com/services-1",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
     "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
+    "permission": "not_obtained",
+    "availability": "unknown"
   },
   {
-    "id": "tabechoku-29326",
-    "name": "乙姫丸&乙姫屋",
-    "region": "熊本県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "魚、ウニ、サザエ、ワカメ、ワタリガニ",
-    "locality": "上天草市",
-    "summary": "上天草市の湯島で四代続く漁業者。ウニやサザエ、ワタリガニ、ワカメなどを扱う。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "熊本県上天草市"
-      },
-      {
-        "field": "commodities",
-        "text": "魚、ウニ、サザエ、ワカメ、ワタリガニ"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/29326",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク",
-    "photo": "/shop/images/producers/29326.jpg"
-  },
-  {
-    "id": "tabechoku-3078382",
-    "name": "トボリファーム",
-    "region": "長野県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "ケール",
-    "locality": "北佐久郡御代田町",
-    "summary": "御代田町の高冷地でケールを育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "長野県北佐久郡御代田町"
-      },
-      {
-        "field": "commodities",
-        "text": "ケール"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3078382",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-22346",
-    "name": "平田花園",
-    "region": "佐賀県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "カーネーション、唐辛子",
-    "locality": "唐津市",
-    "summary": "唐津でカーネーションなどを育てる花き農園。唐辛子も扱う。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "佐賀県唐津市"
-      },
-      {
-        "field": "commodities",
-        "text": "カーネーション、唐辛子"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22346",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-24909",
-    "name": "ケーズファーム",
-    "region": "和歌山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "柿",
-    "locality": "橋本市",
-    "summary": "橋本市で三代続く柿農家。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "和歌山県橋本市"
-      },
-      {
-        "field": "commodities",
-        "text": "柿"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/24909",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-21135",
-    "name": "海ぶどう屋さん　富永養殖",
-    "region": "沖縄県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "海ぶどう",
-    "locality": "糸満市",
-    "summary": "糸満市で海ぶどうを養殖。2014年から手がけている。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "沖縄県糸満市"
-      },
-      {
-        "field": "commodities",
-        "text": "海ぶどう"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/21135",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3077806",
-    "name": "花笑み農園",
-    "region": "岡山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "ぶどう",
-    "locality": "真庭市",
-    "summary": "真庭の寒暖差を生かし、ぶどうを育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "岡山県真庭市"
-      },
-      {
-        "field": "commodities",
-        "text": "ぶどう"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3077806",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-23159",
-    "name": "せんい生活 熊本県人吉市",
-    "region": "熊本県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "きくらげ、しいたけ",
-    "locality": "人吉市",
-    "summary": "人吉で、きくらげと温泉しいたけを育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "熊本県人吉市"
-      },
-      {
-        "field": "commodities",
-        "text": "きくらげ、しいたけ"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/23159",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-28230",
-    "name": "うおぬま小岩農園",
-    "region": "新潟県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "米",
-    "locality": "魚沼市",
-    "summary": "魚沼市で農薬の使用量を抑えた米づくりに取り組む。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "新潟県魚沼市"
-      },
-      {
-        "field": "commodities",
-        "text": "米"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/28230",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-22446",
-    "name": "中村農場",
-    "region": "鹿児島県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "甘夏・レモン・ライム",
-    "locality": "阿久根市",
-    "summary": "阿久根で甘夏、レモン、ライムを育てる。レモンとライムの食べ比べを出品したこともある。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "鹿児島県阿久根市"
-      },
-      {
-        "field": "commodities",
-        "text": "甘夏・レモン・ライム"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22446",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク",
-    "photo": "/shop/images/producers/22446.jpg"
-  },
-  {
-    "id": "tabechoku-3077223",
-    "name": "西谷農園",
-    "region": "鳥取県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "梨・米・玉ねぎ",
-    "locality": "倉吉市",
-    "summary": "梨を中心に米や玉ねぎも生産。梨の品種には二十世紀がある。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "鳥取県倉吉市"
-      },
-      {
-        "field": "commodities",
-        "text": "梨・米・玉ねぎ"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3077223",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-26182",
-    "name": "葱や けんもち",
-    "region": "埼玉県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "深谷ねぎ",
-    "locality": "深谷市",
-    "summary": "埼玉県深谷市で「深谷蜜ねぎ」を育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "埼玉県深谷市"
-      },
-      {
-        "field": "commodities",
-        "text": "深谷ねぎ"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/26182",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク",
-    "photo": "/shop/images/producers/26182.jpg",
-    "photoSource": "https://negiya-kenmochi.com/negiya/",
-    "photoKind": "producer_official_site_scene",
-    "photoAlt": "無人直売所",
-    "photoWidth": 286,
-    "photoHeight": 286
-  },
-  {
-    "id": "tabechoku-22840",
-    "name": "にしぐち農園",
-    "region": "和歌山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "梨・柿・みかん・和牛",
-    "locality": "紀の川市",
-    "summary": "紀の川市で梨・柿・みかんを育て、和牛の肥育も手がける。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "和歌山県紀の川市"
-      },
-      {
-        "field": "commodities",
-        "text": "梨・柿・みかん・和牛"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/22840",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-25387",
-    "name": "三田　忠和",
-    "region": "長野県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "ぶどう・キウイフルーツ",
-    "locality": "須坂市",
-    "summary": "須坂市でぶどうとキウイフルーツを育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "長野県須坂市"
-      },
-      {
-        "field": "commodities",
-        "text": "ぶどう・キウイフルーツ"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/25387",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-29333",
-    "name": "さつまゆうすい農場　そのやま農園",
-    "region": "鹿児島県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "野菜",
-    "locality": "湧水町",
-    "summary": "湧水町で野菜を育てる農園。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "鹿児島県湧水町"
-      },
-      {
-        "field": "commodities",
-        "text": "野菜"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/29333",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-20817",
-    "name": "伊吹島プロジェクト",
-    "region": "香川県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "カタクチイワシ・いりこ",
-    "locality": "観音寺市",
-    "summary": "観音寺市・伊吹島のカタクチイワシを扱う。出品例は釜揚げいりこ。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "香川県観音寺市"
-      },
-      {
-        "field": "commodities",
-        "text": "カタクチイワシ・いりこ"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/20817",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3078123",
-    "name": "のどかなナチュラルファーム",
-    "region": "福岡県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "季節の野菜・果物・乾燥粉末",
-    "locality": "岡垣町",
-    "summary": "季節の野菜や果物を育て、乾燥・粉末加工も手がける。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "福岡県岡垣町"
-      },
-      {
-        "field": "commodities",
-        "text": "季節の野菜・果物・乾燥粉末"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3078123",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-22251",
-    "name": "松島牡蠣屋",
+    "id": "komorebi",
+    "name": "木漏れ日農園",
     "region": "宮城県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
+    "locality": "登米市",
+    "categories": [
+      "野菜"
+    ],
+    "audiences": [
+      "家庭用"
+    ],
+    "frequency": [
+      "定期"
+    ],
     "smallLot": null,
     "minimum": null,
-    "commodities": "牡蠣、ワタリガニ、イシガニ、マダコ",
-    "locality": "宮城郡松島町",
-    "summary": "松島町で三世代にわたり牡蠣を養殖。ワタリガニやマダコなども扱う。",
+    "summary": "宮城県北部で野菜約70品種とハーブ約20品種を栽培し、栽培期間中農薬・化学肥料不使用の旬野菜やハーブ8～15種を詰め合わせる定期便を案内している。",
     "evidence": [
       {
-        "field": "locality",
-        "text": "宮城県宮城郡松島町"
+        "field": "frequency",
+        "text": "「【定期便】旬野菜セット 月1回」ページで毎月1回・全6回のお届け、7月～12月の定期コースと案内。"
       },
       {
-        "field": "commodities",
-        "text": "牡蠣、ワタリガニ、イシガニ、マダコ"
+        "field": "locality",
+        "text": "宮城県北部の里山で育った野菜、登米市伝統野菜を保存・販売する農家と案内。"
       }
     ],
-    "url": "https://www.tabechoku.com/producers/22251",
-    "profileSource": null,
-    "kind": "marketplace_reference",
+    "url": "https://komorebinoen.theshop.jp/items/63198318",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
     "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク",
-    "photo": "/shop/images/producers/22251.jpg"
+    "permission": "not_obtained",
+    "availability": "unknown"
   },
   {
-    "id": "tabechoku-27121",
-    "name": "ほのぼの農園",
-    "region": "愛媛県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
+    "id": "yanagidate",
+    "name": "農事組合法人ファルムやなぎだて",
+    "region": "秋田県",
+    "locality": "鹿角市",
+    "categories": [
+      "米"
+    ],
+    "audiences": [
+      "飲食店・事業者"
+    ],
+    "frequency": [
+      "単発",
+      "定期"
+    ],
     "smallLot": null,
     "minimum": null,
-    "commodities": "米、麦、野菜、とうもろこし",
-    "locality": "伊予郡松前町",
-    "summary": "土づくりを重視し、米、麦、とうもろこしなどを育てる。",
+    "summary": "秋田県鹿角市十和田で稲作を営む農業法人で、あきたこまちを中心に外食・中食、米穀卸、小売へ産地から直接供給している。年間数量を決めた定期出荷やスポット取引の相談に応じている。",
     "evidence": [
       {
-        "field": "locality",
-        "text": "愛媛県伊予郡松前町"
+        "field": "audience",
+        "text": "「業務用・卸のお客様へ」で外食・中食、米穀卸、小売へ直接供給、新規取引先募集と案内。"
       },
       {
-        "field": "commodities",
-        "text": "米、麦、野菜、とうもろこし"
+        "field": "frequency",
+        "text": "「お取引のかたち」で年間を通した安定供給・定期出荷の相談可、年間契約・スポット等を決めると案内。"
       }
     ],
-    "url": "https://www.tabechoku.com/producers/27121",
-    "profileSource": null,
-    "kind": "marketplace_reference",
+    "url": "https://farm-y.com/",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
     "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
+    "permission": "not_obtained",
+    "availability": "unknown"
   },
   {
-    "id": "tabechoku-3077433",
-    "name": "西果樹園",
-    "region": "和歌山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "みかん、はっさく、レモン、南高梅",
-    "locality": "有田郡有田川町",
-    "summary": "有田川町の五代続く果樹園。みかんのほか、はっさく、レモン、南高梅を育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "和歌山県有田郡有田川町"
-      },
-      {
-        "field": "commodities",
-        "text": "みかん、はっさく、レモン、南高梅"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3077433",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-28741",
-    "name": "伊藤果樹農園",
-    "region": "青森県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "りんご",
-    "locality": "青森市",
-    "summary": "青森市で有機肥料を使った土づくりに取り組むりんご農園。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "青森県青森市"
-      },
-      {
-        "field": "commodities",
-        "text": "りんご"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/28741",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-23510",
-    "name": "うしろ農園",
-    "region": "兵庫県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "トマト、野菜",
-    "locality": "洲本市",
-    "summary": "洲本市で高糖度トマトなどの野菜を育てる。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "兵庫県洲本市"
-      },
-      {
-        "field": "commodities",
-        "text": "トマト、野菜"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/23510",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-21399",
-    "name": "Farmer‘s Yard",
-    "region": "兵庫県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "有機野菜",
-    "locality": "神戸市北区",
-    "summary": "神戸市北区で多品種の野菜を育てる農園。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "兵庫県神戸市北区"
-      },
-      {
-        "field": "commodities",
-        "text": "有機野菜"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/21399",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-3077711",
-    "name": "どんたけし農園",
-    "region": "熊本県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "平飼い卵、野菜",
-    "locality": "菊池市",
-    "summary": "菊池市で平飼いの鶏を育て、野菜づくりも手がける。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "熊本県菊池市"
-      },
-      {
-        "field": "commodities",
-        "text": "平飼い卵、野菜"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/3077711",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-28986",
-    "name": "日生かき安本",
-    "region": "岡山県",
-    "categories": [],
-    "audiences": [],
-    "frequency": [],
-    "smallLot": null,
-    "minimum": null,
-    "commodities": "牡蠣",
-    "locality": "備前市日生町",
-    "summary": "備前市日生町を拠点に、季節の牡蠣を扱う。",
-    "evidence": [
-      {
-        "field": "locality",
-        "text": "岡山県備前市日生町"
-      },
-      {
-        "field": "commodities",
-        "text": "牡蠣"
-      }
-    ],
-    "url": "https://www.tabechoku.com/producers/28986",
-    "profileSource": null,
-    "kind": "marketplace_reference",
-    "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
-  },
-  {
-    "id": "tabechoku-25319",
-    "name": "Farm おとらふ",
+    "id": "kaneko",
+    "name": "株式会社金子農園",
     "region": "山形県",
-    "categories": [],
-    "audiences": [],
+    "locality": "高畠町",
+    "categories": [
+      "米"
+    ],
+    "audiences": [
+      "家庭用"
+    ],
+    "frequency": [
+      "定期"
+    ],
+    "smallLot": null,
+    "minimum": null,
+    "summary": "山形県高畠町を拠点につや姫・雪若丸を生産販売し、10月から翌年9月まで希望月に届ける米の定期購入・年間予約を受け付けている。",
+    "evidence": [
+      {
+        "field": "frequency",
+        "text": "高畠町を拠点に、つや姫・雪若丸の生産販売、米の定期購入・年間予約を承ると案内。"
+      },
+      {
+        "field": "schedule",
+        "text": "定期購入は希望月にお届けし、インターネット・FAX・郵送・電話で注文を受けると案内。"
+      }
+    ],
+    "url": "https://www.kaneko-farm.com/",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "ando",
+    "name": "あんどう旬彩園",
+    "region": "福島県",
+    "locality": "福島市",
+    "categories": [
+      "野菜"
+    ],
+    "audiences": [
+      "飲食店・事業者"
+    ],
     "frequency": [],
     "smallLot": null,
     "minimum": null,
-    "commodities": "さくらんぼ、ラ・フランス",
-    "locality": "寒河江市",
-    "summary": "寒河江の果樹園。さくらんぼや洋梨のラ・フランスを育てる。",
+    "summary": "福島市を拠点に年間200品目以上の野菜を栽培し、飲食店向けに収穫した野菜を直接届ける卸売を行っている。レストラン、カフェ、居酒屋、福祉施設などとの取引に対応している。",
     "evidence": [
       {
-        "field": "locality",
-        "text": "山形県寒河江市"
+        "field": "audience",
+        "text": "「飲食店様向け」ページで福島市を拠点に飲食店向けの野菜卸売を行い、さまざまな事業者との取引に対応と案内。"
       },
       {
         "field": "commodities",
-        "text": "さくらんぼ、ラ・フランス"
+        "text": "年間200品目以上の野菜を栽培し、季節ごとの旬に合わせた提案を行うと案内。"
       }
     ],
-    "url": "https://www.tabechoku.com/producers/25319",
-    "profileSource": null,
-    "kind": "marketplace_reference",
+    "url": "https://ando-vege-garden.com/restaurant-vegetable-wholesale/",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
     "enrolled": false,
-    "availability": "unknown",
-    "sourcePlatform": "食べチョク"
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "sanba",
+    "name": "サンバファーム",
+    "region": "千葉県",
+    "locality": "山武市",
+    "categories": [
+      "野菜",
+      "加工品"
+    ],
+    "audiences": [
+      "飲食店・事業者",
+      "家庭用"
+    ],
+    "frequency": [
+      "単発",
+      "定期"
+    ],
+    "smallLot": null,
+    "minimum": null,
+    "summary": "千葉県山武市で年間100品目を有機栽培する農園で、飲食店向け野菜と一般家庭向け野菜セット、生姜・野菜加工品を届けている。家庭向けにはサイズと頻度を選べるやさい定期便がある。",
+    "evidence": [
+      {
+        "field": "audience",
+        "text": "トップページに千葉県山武市から「飲食店で使う野菜」「一般家庭向け野菜セット」「生姜・野菜加工品」を届けると案内。"
+      },
+      {
+        "field": "frequency",
+        "text": "「やさい定期便」としてサイズと頻度を選べるセットの案内と、おまかせ便・単品注文の案内がある。"
+      }
+    ],
+    "url": "https://www.sanbafarm.com/",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "aoki",
+    "name": "青木農園",
+    "region": "神奈川県",
+    "locality": "三浦市",
+    "categories": [
+      "野菜"
+    ],
+    "audiences": [
+      "飲食店・事業者"
+    ],
+    "frequency": [],
+    "smallLot": null,
+    "minimum": null,
+    "summary": "三浦半島で野菜を生産する農園で、飲食店・スーパー・食品加工などの業者向けに直接販売を受け付けている。海外野菜や生産が難しい野菜のリクエストに応えるオーダー生産も案内している。",
+    "evidence": [
+      {
+        "field": "audience",
+        "text": "「業販お取引き」ページに、直接仕入れを希望する飲食店・スーパー・食品加工などの業者から直接販売を受けると案内。"
+      },
+      {
+        "field": "spec",
+        "text": "業者向けの農園見学受け入れとサンプル野菜の提供（1業者3品目まで）の案内がある。"
+      }
+    ],
+    "url": "https://aokinouen.com/partner/",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "inenoha",
+    "name": "イネノハ",
+    "region": "新潟県",
+    "locality": "十日町市",
+    "categories": [
+      "米"
+    ],
+    "audiences": [
+      "飲食店・事業者"
+    ],
+    "frequency": [
+      "単発",
+      "定期"
+    ],
+    "smallLot": true,
+    "minimum": null,
+    "summary": "新潟県魚沼地域で四代続く生産農家で、魚沼産コシヒカリを飲食店・旅館・ホテル・給食・小売卸などの事業者向けに農家直送している。注文後に精米し、玄米・白米ともに対応する。",
+    "evidence": [
+      {
+        "field": "audience",
+        "text": "「業務用 魚沼産コシヒカリ」ページに、飲食店・旅館・ホテル・給食・社員食堂・弁当・小売卸向けに農家直送すると案内。価格は数量・頻度による個別見積もり。"
+      },
+      {
+        "field": "smallLot",
+        "text": "FAQに最低ロットは用途により提案が異なり少量から大口まで相談できると案内。毎週・毎月など定期的な届けにも対応。"
+      }
+    ],
+    "url": "https://www.uonuma-kome.com/gyomu/",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "suirin",
+    "name": "水輪ナチュラルファーム",
+    "region": "長野県",
+    "locality": "長野市",
+    "categories": [
+      "野菜"
+    ],
+    "audiences": [
+      "家庭用"
+    ],
+    "frequency": [
+      "定期"
+    ],
+    "smallLot": null,
+    "minimum": null,
+    "summary": "長野県長野市上ケ屋（飯綱高原）の農園で、農薬・化学肥料・動物性肥料を使わない自然農法の野菜をセットにして届けるお野菜定期便を案内している。",
+    "evidence": [
+      {
+        "field": "frequency",
+        "text": "「ご購入」ページに「自然農法お野菜定期便」として、農薬・化学肥料・動物性肥料一切不使用の採れたて野菜をセットで届けると案内。"
+      },
+      {
+        "field": "spec",
+        "text": "定期便のコース内容・料金やお試しパックの案内がある。"
+      }
+    ],
+    "url": "https://suirin-naturalfarm.com/buy/",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "ichikawaen",
+    "name": "市川園",
+    "region": "静岡県",
+    "categories": [
+      "茶"
+    ],
+    "audiences": [
+      "飲食店・事業者"
+    ],
+    "frequency": [],
+    "smallLot": true,
+    "minimum": null,
+    "summary": "静岡茶100%の深蒸し茶を扱う事業者で、法人向けに緑茶製品のOEM製造と卸販売を案内している。卸販売では茶葉を業務用価格で提供し、飲食店・小売業向けに提案するとしている。",
+    "evidence": [
+      {
+        "field": "smallLot",
+        "text": "「法人のお客様へ OEM・卸売商品のご案内」ページに、OEM製造は小ロット対応と案内。"
+      },
+      {
+        "field": "audience",
+        "text": "卸販売として高品質の茶葉を業務用価格で提供し、飲食店・小売業向けに最適な緑茶を提案すると案内。小ロットから大量生産まで対応。"
+      }
+    ],
+    "url": "https://www.ichikawaen.co.jp/shop/pages/oem.aspx",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "harapeko",
+    "name": "はらぺこ畑 杉正農園",
+    "region": "愛知県",
+    "locality": "西尾市",
+    "categories": [
+      "野菜"
+    ],
+    "audiences": [
+      "飲食店・事業者"
+    ],
+    "frequency": [],
+    "smallLot": null,
+    "minimum": null,
+    "summary": "愛知県西尾市で120年以上野菜を育て、現在は6代目が営む農園で、飲食店経営者向けに農家から直接野菜を仕入れる案内をしている。中間業者を通さない直接仕入れのメリットを説明している。",
+    "evidence": [
+      {
+        "field": "audience",
+        "text": "「飲食店経営者の方へ」ページが公式通販サイト内に設けられ、西尾市で作り続けて1世紀以上と案内。"
+      },
+      {
+        "field": "spec",
+        "text": "農家から直接野菜を仕入れるメリットとして、中間マージンがかからないことや収穫したての野菜を直接仕入れられることを説明。"
+      }
+    ],
+    "url": "https://www.harapekobatake.shop/owner",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "kawau",
+    "name": "Kawau Farms（カワウファームス）",
+    "region": "京都府",
+    "locality": "久御山町",
+    "categories": [
+      "野菜"
+    ],
+    "audiences": [
+      "飲食店・事業者"
+    ],
+    "frequency": [
+      "定期"
+    ],
+    "smallLot": null,
+    "minimum": null,
+    "summary": "京都府久御山町で約25年くうしん菜を作ってきた農園で、市場・卸・スーパー・飲食店へ年間契約で出荷している。業務用は500gからのバラ売り規格があり、初めての取引検討者には無料サンプルも案内している。",
+    "evidence": [
+      {
+        "field": "frequency",
+        "text": "「取引をご検討の方へ」ページに「市場・卸・スーパー・飲食店へ、すべて年間契約で出荷」と案内。"
+      },
+      {
+        "field": "spec",
+        "text": "取扱い規格「業務用：500gからのバラ売り」と無料サンプル（500g）の案内がある。"
+      }
+    ],
+    "url": "https://kawaufarms.com/torihiki/",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "iteya",
+    "name": "射手矢農園株式会社",
+    "region": "大阪府",
+    "locality": "泉佐野市",
+    "categories": [
+      "野菜"
+    ],
+    "audiences": [
+      "飲食店・事業者"
+    ],
+    "frequency": [
+      "単発",
+      "定期"
+    ],
+    "smallLot": true,
+    "minimum": null,
+    "summary": "大阪・泉佐野の畑で泉州たまねぎや泉州松波キャベツを育てる農園で、飲食店・小売店向けの卸販売を本格的にスタートしたと案内している。継続取引・スポット取引の相談も可能としている。",
+    "evidence": [
+      {
+        "field": "audience",
+        "text": "「飲食店様へ」ページに「飲食店さま・小売店さま向けの卸販売を本格的にスタート」と案内。"
+      },
+      {
+        "field": "smallLot",
+        "text": "取引案内に「小ロット対応可（最小ロット／キャベツ15kg）」「継続取引・スポット取引 相談可」と案内。"
+      }
+    ],
+    "url": "https://tamanegi.tv/kouri",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "magoyasai",
+    "name": "まごやさい",
+    "region": "広島県",
+    "locality": "安芸高田市",
+    "categories": [
+      "野菜"
+    ],
+    "audiences": [
+      "飲食店・事業者",
+      "家庭用"
+    ],
+    "frequency": [
+      "単発",
+      "定期"
+    ],
+    "smallLot": null,
+    "minimum": null,
+    "summary": "広島県安芸高田市を拠点に、旬の野菜セットの定期宅配を毎月1回お届けしている。定期宅配のほか、旬の野菜セットの個別宅配や飲食店専用の注文方法も案内している。",
+    "evidence": [
+      {
+        "field": "frequency",
+        "text": "「宅配セットのお申込み」ページに「定期宅配 毎月1回（5～12月：計8回／ロングは3～12月：計10回）、旬の野菜をセットでお届けします」と案内。"
+      },
+      {
+        "field": "audience",
+        "text": "個別宅配の案内と「飲食店様専用のご注文方法をご用意しております」との案内がある。"
+      }
+    ],
+    "url": "https://www.magoyasai.com/request/",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "wakaba",
+    "name": "若葉農園",
+    "region": "徳島県",
+    "locality": "石井町",
+    "categories": [
+      "野菜",
+      "加工品"
+    ],
+    "audiences": [
+      "家庭用"
+    ],
+    "frequency": [
+      "単発",
+      "定期"
+    ],
+    "smallLot": null,
+    "minimum": null,
+    "summary": "徳島・石井町で1998年から自然農法を続ける農園で、肥料・農薬を使用しない季節の野菜8品目前後のセットを定期宅配している。定期購入は毎週・隔週・月に1回から選べ、お試し1回購入も用意している。",
+    "evidence": [
+      {
+        "field": "frequency",
+        "text": "「定期宅配 野菜セット」ページに「定期購入 出荷パターンをお選びいただけます 毎週・隔週（2週間に1回）・月に1回」と案内。"
+      },
+      {
+        "field": "spec",
+        "text": "「まずはお試し１回購入」の案内と、トップページに「徳島・石井町で1998年から自然農法を続ける農園」と案内。"
+      }
+    ],
+    "url": "https://wakabafarm.com/pages/delivery",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "yorisou",
+    "name": "yorisou farm en",
+    "region": "香川県",
+    "locality": "小豆島町",
+    "categories": [
+      "野菜"
+    ],
+    "audiences": [
+      "家庭用"
+    ],
+    "frequency": [
+      "単発",
+      "定期"
+    ],
+    "smallLot": null,
+    "minimum": null,
+    "summary": "香川県小豆郡小豆島町の農園で、旬のお野菜定期便をS・M・Lの3サイズで案内している。お届け間隔は毎週・隔週・月1回から選べ、お試し（単発）での購入も承っている。",
+    "evidence": [
+      {
+        "field": "frequency",
+        "text": "「お野菜定期便」ページに「お届けの間隔を毎週、隔週、月1回からお選びください」と案内。"
+      },
+      {
+        "field": "spec",
+        "text": "「お試し(単発)でのご購入も承っています」と案内し、ページタイトルに香川県小豆郡小豆島町の農園と明記。"
+      }
+    ],
+    "url": "https://yorisoufarmen.com/salad/",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "matsunomi",
+    "name": "松の実ファーム",
+    "region": "福岡県",
+    "locality": "福岡市",
+    "categories": [
+      "野菜"
+    ],
+    "audiences": [
+      "飲食店・事業者"
+    ],
+    "frequency": [
+      "定期"
+    ],
+    "smallLot": null,
+    "minimum": null,
+    "summary": "年間約50種類（200品種）程度の有機野菜を栽培し、すべて有機JAS認証のある野菜を飲食店向けに卸売販売している。お送りできる野菜は季節により変わるため、事前打ち合わせにより相談するとしている。",
+    "evidence": [
+      {
+        "field": "audience",
+        "text": "「有機野菜を飲食店のお客様に卸売販売」ページの見出しで、定期的に有機野菜を届けると案内。"
+      },
+      {
+        "field": "commodities",
+        "text": "年間約50種類（200品種）程度、有機JAS認証のある有機野菜を栽培していると案内。"
+      }
+    ],
+    "url": "https://matsunomifarm.jp/Shop/restaurant.html",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "arimizu",
+    "name": "有水農園",
+    "region": "宮崎県",
+    "locality": "小林市",
+    "categories": [
+      "野菜"
+    ],
+    "audiences": [
+      "飲食店・事業者",
+      "家庭用"
+    ],
+    "frequency": [
+      "単発",
+      "定期"
+    ],
+    "smallLot": true,
+    "minimum": null,
+    "summary": "宮崎県小林市でねぎ、にんじん、ブロッコリー、ショウガなど多様な野菜を栽培し、生産・卸を行っている。業務用の大口注文に対応するほか、ご家庭用としても利用できるとしている。",
+    "evidence": [
+      {
+        "field": "audience",
+        "text": "トップページに宮崎県小林市で野菜を生産・卸し、業務用の大口注文にも対応し、飲食店や法人、ご家庭用としても利用できると案内。"
+      },
+      {
+        "field": "smallLot",
+        "text": "少量の注文から大量の注文まで幅広く対応し、定期的な注文にも対応可能と案内。"
+      }
+    ],
+    "url": "https://arimizunouen.com/",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "yanagita",
+    "name": "柳田製茶",
+    "region": "鹿児島県",
+    "locality": "さつま町",
+    "categories": [
+      "茶"
+    ],
+    "audiences": [
+      "飲食店・事業者"
+    ],
+    "frequency": [],
+    "smallLot": null,
+    "minimum": null,
+    "summary": "鹿児島の製茶事業者で、飲食・宿泊業やお茶商品の仕入れを希望する事業者向けに業務用の煎茶のお取引を案内している。飲食店向けには若蒸煎茶の利用例を示している。",
+    "evidence": [
+      {
+        "field": "audience",
+        "text": "「業務用の煎茶・お取引のご案内」ページに飲食・宿泊業や仕入れでのお取引を希望する事業者へのご案内と記載。"
+      },
+      {
+        "field": "spec",
+        "text": "「飲食店様向けのお茶」に若蒸煎茶が日本料理店やレストランのお茶として利用されていると案内。"
+      }
+    ],
+    "url": "https://yanagita-tea.jp/btob.html",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
+  },
+  {
+    "id": "yumekan",
+    "name": "株式会社夢感動ファーム",
+    "region": "沖縄県",
+    "locality": "東村",
+    "categories": [
+      "果物",
+      "野菜"
+    ],
+    "audiences": [
+      "飲食店・事業者"
+    ],
+    "frequency": [],
+    "smallLot": null,
+    "minimum": null,
+    "summary": "沖縄県の農園で、自社農園内で栽培している果実・野菜について、飲食店・バイヤー向けに、飲食店向け加工品や商品開発・試作用として活用できる原料の卸販売を行っている。",
+    "evidence": [
+      {
+        "field": "audience",
+        "text": "「飲食業・バイヤーの皆様」ページに飲食店・バイヤーへ農園内で栽培している果実・野菜の原料の卸販売も行っていると案内。"
+      }
+    ],
+    "url": "https://yumekan.com/help/restaurants_and_buyers",
+    "checked": "2026-12-05",
+    "kind": "official_reference",
+    "enrolled": false,
+    "permission": "not_obtained",
+    "availability": "unknown"
   }
 ]

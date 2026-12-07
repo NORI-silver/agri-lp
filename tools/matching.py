@@ -1,5 +1,4 @@
 """Attributed references, not enrolled sellers. No product offers."""
-PROFILE_PHOTO_IDS = frozenset({"22251", "22446", "29326"})
 
 REFERENCES = [
  dict(id='nishikaze',name='西風農園',region='福岡県',categories=['野菜'],audiences=['飲食店・事業者'],frequency=[],smallLot=True,minimum=None,
@@ -18,55 +17,101 @@ REFERENCES = [
       summary='家庭向けの旬野菜の定期便を案内しています。配送地域ごとの条件は公式サイトで確認できます。',
       evidence=[dict(field='audience',text='家庭向けの野菜定期便の案内。'),dict(field='frequency',text='隔週・月2回の野菜定期便を案内。送料は地域で変動。')],
       url='https://www.chiba-farm.world/subscription'),
+ dict(id='yoshihara',name='株式会社吉原農場',region='北海道',locality='東神楽町',categories=['野菜','加工品'],audiences=['飲食店・事業者'],frequency=[],smallLot=None,minimum=None,
+      summary='北海道東神楽町で4代続く農家で、キタノカオリ小麦100％の強力粉や雪アスパラ、春アスパラ、ジャガイモ、トウモロコシをベーカリーやレストランなど事業者向けに卸している。',
+      evidence=[dict(field='audience',text='公式サイトの「事業者の皆さまへ」で、収穫物を多数のベーカリーやレストランで利用と案内。'),dict(field='commodities',text='「卸売り商品のご紹介」にキタノカオリ100、雪アスパラ、春アスパラ、トウモロコシ、ジャガイモを掲載。')],
+      url='https://corp.yoshiharafarm.com/',checked='2026-12-05'),
+ dict(id='kashiwazaki',name='有限会社柏崎青果',region='青森県',categories=['野菜','加工品'],audiences=['飲食店・事業者'],frequency=[],smallLot=True,minimum=None,
+      summary='青森県産のにんにく、長芋、ごぼうなどを扱い、商社や食品卸、外食・中食産業向けに卸販売を行っている。既存商品は全て卸売り可能としている。',
+      evidence=[dict(field='smallLot',text='「お取引方法について」で小容量・大容量・小ロット・大ロットまで対応可能、直接取引も相談可と案内。'),dict(field='audience',text='外食・中食産業の業務用商品として、青森県産おいらせにんにく、長芋、野菜パウダー、乾燥チップ等を掲載。')],
+      url='https://kashiwazakiseika.com/business/wholesale/',checked='2026-12-05'),
+ dict(id='baba',name='馬場農園',region='岩手県',locality='北上市',categories=['野菜'],audiences=['飲食店・事業者','家庭用'],frequency=[],smallLot=None,minimum=None,
+      summary='かぼちゃ、雪下にんじん、小菊、小麦などを栽培し、企業向けの業務用出荷を中心に、自社ECサイトを通じて個人向け販売も行っている。ロット・納期・品目の相談に応じている。',
+      evidence=[dict(field='commodities',text='「サービス」ページで栽培作目としてかぼちゃ、雪下にんじん、小菊、小麦を掲載。'),dict(field='audience',text='企業向け業務用出荷を中心とし個人にも販売、ロット・納期・品目は問い合わせ相談可と案内。')],
+      url='https://www.creacrops.com/services-1',checked='2026-12-05'),
+ dict(id='komorebi',name='木漏れ日農園',region='宮城県',locality='登米市',categories=['野菜'],audiences=['家庭用'],frequency=['定期'],smallLot=None,minimum=None,
+      summary='宮城県北部で野菜約70品種とハーブ約20品種を栽培し、栽培期間中農薬・化学肥料不使用の旬野菜やハーブ8～15種を詰め合わせる定期便を案内している。',
+      evidence=[dict(field='frequency',text='「【定期便】旬野菜セット 月1回」ページで毎月1回・全6回のお届け、7月～12月の定期コースと案内。'),dict(field='locality',text='宮城県北部の里山で育った野菜、登米市伝統野菜を保存・販売する農家と案内。')],
+      url='https://komorebinoen.theshop.jp/items/63198318',checked='2026-12-05'),
+ dict(id='yanagidate',name='農事組合法人ファルムやなぎだて',region='秋田県',locality='鹿角市',categories=['米'],audiences=['飲食店・事業者'],frequency=['単発','定期'],smallLot=None,minimum=None,
+      summary='秋田県鹿角市十和田で稲作を営む農業法人で、あきたこまちを中心に外食・中食、米穀卸、小売へ産地から直接供給している。年間数量を決めた定期出荷やスポット取引の相談に応じている。',
+      evidence=[dict(field='audience',text='「業務用・卸のお客様へ」で外食・中食、米穀卸、小売へ直接供給、新規取引先募集と案内。'),dict(field='frequency',text='「お取引のかたち」で年間を通した安定供給・定期出荷の相談可、年間契約・スポット等を決めると案内。')],
+      url='https://farm-y.com/',checked='2026-12-05'),
+ dict(id='kaneko',name='株式会社金子農園',region='山形県',locality='高畠町',categories=['米'],audiences=['家庭用'],frequency=['定期'],smallLot=None,minimum=None,
+      summary='山形県高畠町を拠点につや姫・雪若丸を生産販売し、10月から翌年9月まで希望月に届ける米の定期購入・年間予約を受け付けている。',
+      evidence=[dict(field='frequency',text='高畠町を拠点に、つや姫・雪若丸の生産販売、米の定期購入・年間予約を承ると案内。'),dict(field='schedule',text='定期購入は希望月にお届けし、インターネット・FAX・郵送・電話で注文を受けると案内。')],
+      url='https://www.kaneko-farm.com/',checked='2026-12-05'),
+ dict(id='ando',name='あんどう旬彩園',region='福島県',locality='福島市',categories=['野菜'],audiences=['飲食店・事業者'],frequency=[],smallLot=None,minimum=None,
+      summary='福島市を拠点に年間200品目以上の野菜を栽培し、飲食店向けに収穫した野菜を直接届ける卸売を行っている。レストラン、カフェ、居酒屋、福祉施設などとの取引に対応している。',
+      evidence=[dict(field='audience',text='「飲食店様向け」ページで福島市を拠点に飲食店向けの野菜卸売を行い、さまざまな事業者との取引に対応と案内。'),dict(field='commodities',text='年間200品目以上の野菜を栽培し、季節ごとの旬に合わせた提案を行うと案内。')],
+      url='https://ando-vege-garden.com/restaurant-vegetable-wholesale/',checked='2026-12-05'),
+ dict(id='sanba',name='サンバファーム',region='千葉県',locality='山武市',categories=['野菜','加工品'],audiences=['飲食店・事業者','家庭用'],frequency=['単発','定期'],smallLot=None,minimum=None,
+      summary='千葉県山武市で年間100品目を有機栽培する農園で、飲食店向け野菜と一般家庭向け野菜セット、生姜・野菜加工品を届けている。家庭向けにはサイズと頻度を選べるやさい定期便がある。',
+      evidence=[dict(field='audience',text='トップページに千葉県山武市から「飲食店で使う野菜」「一般家庭向け野菜セット」「生姜・野菜加工品」を届けると案内。'),dict(field='frequency',text='「やさい定期便」としてサイズと頻度を選べるセットの案内と、おまかせ便・単品注文の案内がある。')],
+      url='https://www.sanbafarm.com/',checked='2026-12-05'),
+ dict(id='aoki',name='青木農園',region='神奈川県',locality='三浦市',categories=['野菜'],audiences=['飲食店・事業者'],frequency=[],smallLot=None,minimum=None,
+      summary='三浦半島で野菜を生産する農園で、飲食店・スーパー・食品加工などの業者向けに直接販売を受け付けている。海外野菜や生産が難しい野菜のリクエストに応えるオーダー生産も案内している。',
+      evidence=[dict(field='audience',text='「業販お取引き」ページに、直接仕入れを希望する飲食店・スーパー・食品加工などの業者から直接販売を受けると案内。'),dict(field='spec',text='業者向けの農園見学受け入れとサンプル野菜の提供（1業者3品目まで）の案内がある。')],
+      url='https://aokinouen.com/partner/',checked='2026-12-05'),
+ dict(id='inenoha',name='イネノハ',region='新潟県',locality='十日町市',categories=['米'],audiences=['飲食店・事業者'],frequency=['単発','定期'],smallLot=True,minimum=None,
+      summary='新潟県魚沼地域で四代続く生産農家で、魚沼産コシヒカリを飲食店・旅館・ホテル・給食・小売卸などの事業者向けに農家直送している。注文後に精米し、玄米・白米ともに対応する。',
+      evidence=[dict(field='audience',text='「業務用 魚沼産コシヒカリ」ページに、飲食店・旅館・ホテル・給食・社員食堂・弁当・小売卸向けに農家直送すると案内。価格は数量・頻度による個別見積もり。'),dict(field='smallLot',text='FAQに最低ロットは用途により提案が異なり少量から大口まで相談できると案内。毎週・毎月など定期的な届けにも対応。')],
+      url='https://www.uonuma-kome.com/gyomu/',checked='2026-12-05'),
+ dict(id='suirin',name='水輪ナチュラルファーム',region='長野県',locality='長野市',categories=['野菜'],audiences=['家庭用'],frequency=['定期'],smallLot=None,minimum=None,
+      summary='長野県長野市上ケ屋（飯綱高原）の農園で、農薬・化学肥料・動物性肥料を使わない自然農法の野菜をセットにして届けるお野菜定期便を案内している。',
+      evidence=[dict(field='frequency',text='「ご購入」ページに「自然農法お野菜定期便」として、農薬・化学肥料・動物性肥料一切不使用の採れたて野菜をセットで届けると案内。'),dict(field='spec',text='定期便のコース内容・料金やお試しパックの案内がある。')],
+      url='https://suirin-naturalfarm.com/buy/',checked='2026-12-05'),
+ dict(id='ichikawaen',name='市川園',region='静岡県',categories=['茶'],audiences=['飲食店・事業者'],frequency=[],smallLot=True,minimum=None,
+      summary='静岡茶100%の深蒸し茶を扱う事業者で、法人向けに緑茶製品のOEM製造と卸販売を案内している。卸販売では茶葉を業務用価格で提供し、飲食店・小売業向けに提案するとしている。',
+      evidence=[dict(field='smallLot',text='「法人のお客様へ OEM・卸売商品のご案内」ページに、OEM製造は小ロット対応と案内。'),dict(field='audience',text='卸販売として高品質の茶葉を業務用価格で提供し、飲食店・小売業向けに最適な緑茶を提案すると案内。小ロットから大量生産まで対応。')],
+      url='https://www.ichikawaen.co.jp/shop/pages/oem.aspx',checked='2026-12-05'),
+ dict(id='harapeko',name='はらぺこ畑 杉正農園',region='愛知県',locality='西尾市',categories=['野菜'],audiences=['飲食店・事業者'],frequency=[],smallLot=None,minimum=None,
+      summary='愛知県西尾市で120年以上野菜を育て、現在は6代目が営む農園で、飲食店経営者向けに農家から直接野菜を仕入れる案内をしている。中間業者を通さない直接仕入れのメリットを説明している。',
+      evidence=[dict(field='audience',text='「飲食店経営者の方へ」ページが公式通販サイト内に設けられ、西尾市で作り続けて1世紀以上と案内。'),dict(field='spec',text='農家から直接野菜を仕入れるメリットとして、中間マージンがかからないことや収穫したての野菜を直接仕入れられることを説明。')],
+      url='https://www.harapekobatake.shop/owner',checked='2026-12-05'),
+ dict(id='kawau',name='Kawau Farms（カワウファームス）',region='京都府',locality='久御山町',categories=['野菜'],audiences=['飲食店・事業者'],frequency=['定期'],smallLot=None,minimum=None,
+      summary='京都府久御山町で約25年くうしん菜を作ってきた農園で、市場・卸・スーパー・飲食店へ年間契約で出荷している。業務用は500gからのバラ売り規格があり、初めての取引検討者には無料サンプルも案内している。',
+      evidence=[dict(field='frequency',text='「取引をご検討の方へ」ページに「市場・卸・スーパー・飲食店へ、すべて年間契約で出荷」と案内。'),dict(field='spec',text='取扱い規格「業務用：500gからのバラ売り」と無料サンプル（500g）の案内がある。')],
+      url='https://kawaufarms.com/torihiki/',checked='2026-12-05'),
+ dict(id='iteya',name='射手矢農園株式会社',region='大阪府',locality='泉佐野市',categories=['野菜'],audiences=['飲食店・事業者'],frequency=['単発','定期'],smallLot=True,minimum=None,
+      summary='大阪・泉佐野の畑で泉州たまねぎや泉州松波キャベツを育てる農園で、飲食店・小売店向けの卸販売を本格的にスタートしたと案内している。継続取引・スポット取引の相談も可能としている。',
+      evidence=[dict(field='audience',text='「飲食店様へ」ページに「飲食店さま・小売店さま向けの卸販売を本格的にスタート」と案内。'),dict(field='smallLot',text='取引案内に「小ロット対応可（最小ロット／キャベツ15kg）」「継続取引・スポット取引 相談可」と案内。')],
+      url='https://tamanegi.tv/kouri',checked='2026-12-05'),
+ dict(id='magoyasai',name='まごやさい',region='広島県',locality='安芸高田市',categories=['野菜'],audiences=['飲食店・事業者','家庭用'],frequency=['単発','定期'],smallLot=None,minimum=None,
+      summary='広島県安芸高田市を拠点に、旬の野菜セットの定期宅配を毎月1回お届けしている。定期宅配のほか、旬の野菜セットの個別宅配や飲食店専用の注文方法も案内している。',
+      evidence=[dict(field='frequency',text='「宅配セットのお申込み」ページに「定期宅配 毎月1回（5～12月：計8回／ロングは3～12月：計10回）、旬の野菜をセットでお届けします」と案内。'),dict(field='audience',text='個別宅配の案内と「飲食店様専用のご注文方法をご用意しております」との案内がある。')],
+      url='https://www.magoyasai.com/request/',checked='2026-12-05'),
+ dict(id='wakaba',name='若葉農園',region='徳島県',locality='石井町',categories=['野菜','加工品'],audiences=['家庭用'],frequency=['単発','定期'],smallLot=None,minimum=None,
+      summary='徳島・石井町で1998年から自然農法を続ける農園で、肥料・農薬を使用しない季節の野菜8品目前後のセットを定期宅配している。定期購入は毎週・隔週・月に1回から選べ、お試し1回購入も用意している。',
+      evidence=[dict(field='frequency',text='「定期宅配 野菜セット」ページに「定期購入 出荷パターンをお選びいただけます 毎週・隔週（2週間に1回）・月に1回」と案内。'),dict(field='spec',text='「まずはお試し１回購入」の案内と、トップページに「徳島・石井町で1998年から自然農法を続ける農園」と案内。')],
+      url='https://wakabafarm.com/pages/delivery',checked='2026-12-05'),
+ dict(id='yorisou',name='yorisou farm en',region='香川県',locality='小豆島町',categories=['野菜'],audiences=['家庭用'],frequency=['単発','定期'],smallLot=None,minimum=None,
+      summary='香川県小豆郡小豆島町の農園で、旬のお野菜定期便をS・M・Lの3サイズで案内している。お届け間隔は毎週・隔週・月1回から選べ、お試し（単発）での購入も承っている。',
+      evidence=[dict(field='frequency',text='「お野菜定期便」ページに「お届けの間隔を毎週、隔週、月1回からお選びください」と案内。'),dict(field='spec',text='「お試し(単発)でのご購入も承っています」と案内し、ページタイトルに香川県小豆郡小豆島町の農園と明記。')],
+      url='https://yorisoufarmen.com/salad/',checked='2026-12-05'),
+ dict(id='matsunomi',name='松の実ファーム',region='福岡県',locality='福岡市',categories=['野菜'],audiences=['飲食店・事業者'],frequency=['定期'],smallLot=None,minimum=None,
+      summary='年間約50種類（200品種）程度の有機野菜を栽培し、すべて有機JAS認証のある野菜を飲食店向けに卸売販売している。お送りできる野菜は季節により変わるため、事前打ち合わせにより相談するとしている。',
+      evidence=[dict(field='audience',text='「有機野菜を飲食店のお客様に卸売販売」ページの見出しで、定期的に有機野菜を届けると案内。'),dict(field='commodities',text='年間約50種類（200品種）程度、有機JAS認証のある有機野菜を栽培していると案内。')],
+      url='https://matsunomifarm.jp/Shop/restaurant.html',checked='2026-12-05'),
+ dict(id='arimizu',name='有水農園',region='宮崎県',locality='小林市',categories=['野菜'],audiences=['飲食店・事業者','家庭用'],frequency=['単発','定期'],smallLot=True,minimum=None,
+      summary='宮崎県小林市でねぎ、にんじん、ブロッコリー、ショウガなど多様な野菜を栽培し、生産・卸を行っている。業務用の大口注文に対応するほか、ご家庭用としても利用できるとしている。',
+      evidence=[dict(field='audience',text='トップページに宮崎県小林市で野菜を生産・卸し、業務用の大口注文にも対応し、飲食店や法人、ご家庭用としても利用できると案内。'),dict(field='smallLot',text='少量の注文から大量の注文まで幅広く対応し、定期的な注文にも対応可能と案内。')],
+      url='https://arimizunouen.com/',checked='2026-12-05'),
+ dict(id='yanagita',name='柳田製茶',region='鹿児島県',locality='さつま町',categories=['茶'],audiences=['飲食店・事業者'],frequency=[],smallLot=None,minimum=None,
+      summary='鹿児島の製茶事業者で、飲食・宿泊業やお茶商品の仕入れを希望する事業者向けに業務用の煎茶のお取引を案内している。飲食店向けには若蒸煎茶の利用例を示している。',
+      evidence=[dict(field='audience',text='「業務用の煎茶・お取引のご案内」ページに飲食・宿泊業や仕入れでのお取引を希望する事業者へのご案内と記載。'),dict(field='spec',text='「飲食店様向けのお茶」に若蒸煎茶が日本料理店やレストランのお茶として利用されていると案内。')],
+      url='https://yanagita-tea.jp/btob.html',checked='2026-12-05'),
+ dict(id='yumekan',name='株式会社夢感動ファーム',region='沖縄県',locality='東村',categories=['果物','野菜'],audiences=['飲食店・事業者'],frequency=[],smallLot=None,minimum=None,
+      summary='沖縄県の農園で、自社農園内で栽培している果実・野菜について、飲食店・バイヤー向けに、飲食店向け加工品や商品開発・試作用として活用できる原料の卸販売を行っている。',
+      evidence=[dict(field='audience',text='「飲食業・バイヤーの皆様」ページに飲食店・バイヤーへ農園内で栽培している果実・野菜の原料の卸販売も行っていると案内。')],
+      url='https://yumekan.com/help/restaurants_and_buyers',checked='2026-12-05'),
 ]
 for r in REFERENCES:
- r.update(checked='2026-11-23',kind='official_reference',enrolled=False,permission='not_obtained',availability='unknown')
+ r.setdefault('checked','2026-11-23')
+ r.update(kind='official_reference',enrolled=False,permission='not_obtained',availability='unknown')
 
 def build(root):
  import json,os
  os.makedirs(os.path.join(root,'shop'),exist_ok=True)
- with open(os.path.join(root,'shop/references.json'),'w') as f:json.dump(REFERENCES + list(tabechoku_references()),f,ensure_ascii=False,indent=2)
+ with open(os.path.join(root,'shop/references.json'),'w') as f:json.dump(REFERENCES,f,ensure_ascii=False,indent=2)
 
-def tabechoku_references():
- import json,re
- from pathlib import Path
- from collections import Counter
- rows=json.loads(Path(__file__).with_name('agri_producers.json').read_text(encoding='utf-8'))
- scenes=json.loads(Path(__file__).with_name('official_scene_photos.json').read_text(encoding='utf-8'))
- ids=Counter(r['id'] for r in rows)
- if any(count != 1 for count in ids.values()):
-  raise ValueError('Duplicate producer ID')
- valid_evidence={'profile_record','legacy_profile_record','listing_record'}
- for r in rows:
-  if not re.fullmatch(r'[0-9]+',r['id']) or not r['name'] or not r['region'] or r['evidence_kind'] not in valid_evidence:
-   raise ValueError('Invalid producer reference')
-  goods=r['commodities']
-  locality=r.get('locality')
-  # These are discovery facts, never offers. Check history stays in the source seed.
-  short_place=locality or r['region']
-  useful_goods=goods if goods and goods not in {'農産物','農作物'} else None
-  summary=r.get('profile_note') or (f'{short_place}。取扱品目の例：{useful_goods}。' if useful_goods else None)
-  evidence=[]
-  if locality:
-   evidence.append(dict(field='locality',text=locality if r['region'] in locality else r['region']+locality))
-  if useful_goods:
-   evidence.append(dict(field='commodities',text=useful_goods))
-  photo = {}
-  if r['id'] in PROFILE_PHOTO_IDS:
-   relative = f"shop/images/producers/{r['id']}.jpg"
-   if not (Path(__file__).resolve().parent.parent / relative).is_file():
-    raise ValueError(f'Missing verified photo: {relative}')
-   photo = dict(photo='/' + relative)
-  elif r['id'] in scenes:
-   photo = scenes[r['id']]
-   relative = f"shop/images/producers/{r['id']}.jpg"
-   if photo['photo'] != '/' + relative or not (Path(__file__).resolve().parent.parent / relative).is_file():
-    raise ValueError(f'Missing or mismatched verified scene photo: {relative}')
-  # Profile/listing metadata is not an offer or an audience/category eligibility rule.
-  yield dict(
-   id='tabechoku-'+r['id'],name=r['name'],region=r['region'],categories=[],audiences=[],frequency=[],
-   smallLot=None,minimum=None,commodities=useful_goods,locality=locality,summary=summary,evidence=evidence,
-   url='https://www.tabechoku.com/producers/'+r['id'],profileSource=r.get('profile_source'),
-   kind='marketplace_reference',
-   enrolled=False,availability='unknown',sourcePlatform='食べチョク',**photo,
-  )
