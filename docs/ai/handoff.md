@@ -26,3 +26,4 @@
 
 - 2026-11-22 / Claude / どのAIでも同じ作業ができるように docs/ai/ と GEMINI.md を用意 / このPR / —
 - 2026-12-25 Claude: [B] サイトのアイコン（favicon）をNoriさん指定の画像（緑の丸・双葉・太陽・畑）に変更。favicon.svg を廃止し favicon.ico / favicon-192.png / apple-touch-icon.png に。
+- 2026-12-25 Claude: [B] 「産地のつながり」のヘッダー・フッターのロゴの葉っぱマークを新アイコン画像（/favicon-192.png）に変更（Nori「はい」）。修理側のレンチは据え置き。
