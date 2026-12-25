@@ -3,6 +3,8 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
+- 2026-12-26 / Claude / [B] 「トラクター 修理費用」（35〜51位）を /guide/fee/ と /machine/tractor/ が取り合っていたので、トラクターのページに寄せた（title・h1・費用の節を先頭に）。/guide/fee/ は title とFAQから「トラクター」を外し、トラクターのページへリンク。新しい数字なし（Nori 12/26「戦略キーワードが2ページ目以降のものは早期に1ページ目に」） / claude/tractor-fee-focus / 1/9以降に順位を見る
+
 - 2026-12-25 / Claude / [E] 修理の申し込みで、送る前に条件に合う提携事業者をおすすめ（最初からチェック）し、選んだ事業者にまとめて問い合わせる（Nori「スーモみたいに」）。事業者の一覧はリポジトリに置かず、非公開の受付のしくみ（agri-db ops/repair-inbox/Code.gs の kind=suggest）がその場で返す / 本PR / 受付はまだ準備中（API 空）。専用Gmail agri.madoguchi での設置待ち
 
 - 2026-12-25 / Claude / [E] 運営者の問い合わせ先（agri.madoguchi@gmail.com）を /contact/ と /for-producers/ に掲載（Nori 了承）。掲載修正・削除の受付先 / claude/contact-address-20261225 / 受信の確認は Nori さん
