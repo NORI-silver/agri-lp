@@ -25,3 +25,4 @@
 - 2026-11-23 / ChatGPT / 農産物通販トップの原稿と旧トップ /repair/ 移設をソースに実装 / PR作成中 / tools/build.py で生成物再構築、seo_check、表示・リンク検証後にマージ。決済は未実装
 
 - 2026-11-22 / Claude / どのAIでも同じ作業ができるように docs/ai/ と GEMINI.md を用意 / このPR / —
+- 2026-12-25 Claude: [B] サイトのアイコン（favicon）をNoriさん指定の画像（緑の丸・双葉・太陽・畑）に変更。favicon.svg を廃止し favicon.ico / favicon-192.png / apple-touch-icon.png に。

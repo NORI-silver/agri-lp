@@ -37,7 +37,7 @@ def render(root, path, title, content, policies):
 <meta name="google-site-verification" content="MmM3OGz9LIPxBOmE4jR8GdP4vACP_FrchZwBLT3W0sM">
 <link rel="canonical" href="https://agri.shiokonbu.com/{path}">
 <meta name="robots" content="{robots}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="{asset('/shop/store.css')}">
 <script src="/ga.js"></script>
 <script src="{asset('/shop/matching-core.js')}" defer></script>
