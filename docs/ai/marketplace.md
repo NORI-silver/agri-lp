@@ -13,7 +13,7 @@
 - `shop/runtime.json`：公開版は `orderEndpoint: null`。記録はlocalStorageのみ。運営者は収集しない。端末をまたぐ共有・在庫引当は行わない。端末内の連打を防止するが実ECの注文保証には使用しない。
 - `server/app.py`：**ローカルテスト専用**、Python標準ライブラリとSQLite。`AGRI_DB=/tmp/agri-demo.sqlite AGRI_ADMIN_TOKEN=<local-secret> python3 server/app.py`。127.0.0.1:8874で動作。ランタイム設定を上書きし、同じ画面からPOST `/api/orders`へ接続。価格・送料はサーバーで再計算、注文保存と在庫減算は同一トランザクション。注文識別子と内容による冪等性、同時注文時の在庫超過防止、失敗時ロールバック。管理用GET `/api/admin/orders` は環境変数のBearerトークン必須。個人情報は受け付けない。インターネット公開用の運用基盤・認証・監視・バックアップは未整備。
 - 公開ワークフローは公開用ファイルだけステージし、server/tools/docs/.gitを配信しない。
-- 法務ページは未確定条件と販売停止状態を明記。実販売に必要な正式表記の完成ではない。お問い合わせ受付先は未設定。
+- 法務ページは未確定条件と販売停止状態を明記。実販売に必要な正式表記の完成ではない。お問い合わせ受付先は agri.madoguchi@gmail.com（2026-12-25 Nori 了承、/contact/ と /for-producers/ に掲載）。
 
 ## 決済・実販売の残り
 

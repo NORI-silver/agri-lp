@@ -3,6 +3,8 @@
 どのAI（Claude・ChatGPT・Codex・Gemini・Muse）も、作業の終わりにいちばん上へ1行足します。新しいものが上。
 形：`日付 / AI / やったこと / PR / 残り・次の人へ`
 
+- 2026-12-25 / Claude / [E] 運営者の問い合わせ先（agri.madoguchi@gmail.com）を /contact/ と /for-producers/ に掲載（Nori 了承）。掲載修正・削除の受付先 / claude/contact-address-20261225 / 受信の確認は Nori さん
+
 - 2026-12-05 / Muse / [B] 計測タグの復旧：11/23の再設計で store_layout.py のheadから落ちていた Search Console 確認タグと ga.js を戻し、全24ページを再生成。トップに確認タグが戻り、GSCの所有権確認とGA4計測が再開するはず / 本PR / GSC側で所有権の再確認が通ったか後日チェック
 - 2026-12-01 / Claude / [E] 修理の申し込みフォーム /repair/request/ とメールのリンクを開く /go/ を追加（tools/repair_request.py）。受付のしくみは非公開の agri-db ops/repair-inbox/Code.gs（伏せて事業者へ→受けたときだけ個人情報）。API が空のあいだは準備中・noindex・リンクなし / 本PR / 専用Gmailでデプロイ後に API を入れ、/repair/ からの導線・プライバシー・フッターの「受付は準備中」を直す
 
