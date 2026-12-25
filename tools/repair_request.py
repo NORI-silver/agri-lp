@@ -38,7 +38,7 @@ def radios(name, items):
         f'<label><input type="radio" name="{name}" value="{html.escape(x)}" required> {html.escape(x)}</label>' for x in items) + "</div>"
 
 
-FLOW = '''<ol class="flow"><li><b>機械と困りごとを送る</b><span>お名前・ご連絡先は、まだ事業者に届きません。</span></li><li><b>事業者がお返事</b><span>受けられるか・持ち込みや出張・費用の目安がメールで届きます。</span></li><li><b>頼む先を選ぶ</b><span>「この事業者に頼む」を押したときだけ、その事業者にご連絡先を伝えます。</span></li></ol>'''
+FLOW = '''<ol class="flow"><li><b>機械と困りごとを入れる</b><span>条件に合う事業者が出るので、問い合わせる先を選べます。お名前・ご連絡先は、まだ届きません。</span></li><li><b>事業者がお返事</b><span>受けられるか・持ち込みや出張・費用の目安がメールで届きます。</span></li><li><b>頼む先を選ぶ</b><span>「この事業者に頼む」を押したときだけ、その事業者にご連絡先を伝えます。</span></li></ol>'''
 
 NOT_YET = '<div class="note"><b>受付の準備中です。</b><p>いまはこのフォームから送れません。お急ぎの場合は、<a href="/guide/maker/">メーカーの公式案内</a>から相談先を探してください。</p></div>'
 
@@ -70,7 +70,8 @@ def form_html():
 <label for="rq-addr">番地・建物（出張・引き取りのとき）</label><input id="rq-addr" name="addr" maxlength="120" autocomplete="address-line1" placeholder="例：上志津1-2-3">
 <input class="rq-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label class="rq-agree"><input type="checkbox" name="agree" value="1" required> 下の「ご連絡先の取り扱い」を読み、同意します</label>
-<button class="button" type="submit">お名前を伏せて相談する（無料）</button>
+<div id="rq-pick" class="rq-pick" hidden></div>
+<button class="button" type="submit">おすすめの事業者を見る</button>
 <p id="rq-msg" class="rq-msg" role="status" aria-live="polite"></p>
 </fieldset>
 </form>'''

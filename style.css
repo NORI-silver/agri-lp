@@ -83,3 +83,10 @@ section{scroll-margin-top:24px}
 .rq button{margin-top:18px;width:100%}
 .rq .rq-msg{font-weight:700;margin-top:10px}
 .rq fieldset[disabled]{opacity:.6}
+.rq .rq-pick{margin:18px 0 0}
+.rq .rq-pick-head{background:#eef5e8;border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.rq .rq-pick-head p{margin:4px 0 0;font-size:.85rem}
+.rq label.rq-co{display:flex;gap:10px;align-items:flex-start;font-weight:400;border:1.5px solid #cfe0c3;background:#f7fbf3;border-radius:12px;padding:12px;margin:8px 0}
+.rq label.rq-co input{margin-top:4px;width:20px;height:20px;accent-color:#2f6b2f}
+.rq label.rq-co b{display:block}
+.rq label.rq-co small{display:block;color:#4a5648;font-size:.85rem}
