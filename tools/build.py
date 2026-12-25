@@ -110,7 +110,7 @@ def page(path, d):
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#2f6b2f">
 <meta name="google-site-verification" content="MmM3OGz9LIPxBOmE4jR8GdP4vACP_FrchZwBLT3W0sM">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
 <script src="/ga.js"></script>
 <script type="application/ld+json">
@@ -142,7 +142,7 @@ def page(path, d):
 
 def main():
     not_found = f"""<!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>ページが見つかりません｜{NAME}</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css"></head>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>ページが見つかりません｜{NAME}</title><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/style.css"></head>
 <body><main class="wrap page-intro"><p class="eyebrow">{NAME}</p><h1>ページが見つかりません</h1><p>アドレスが変わったか、公開されていないページです。</p><div class="actions"><a class="button" href="/">トップへ戻る</a><a class="button secondary" href="/guide/how-to-ask/">修理相談の準備へ</a></div></main></body></html>
 """
     open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8").write(not_found)
