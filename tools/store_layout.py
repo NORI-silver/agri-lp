@@ -19,7 +19,7 @@ def render(root, path, title, content, policies):
         current = ' aria-current="page"' if '/' + path == href else ''
         return f'<a href="{href}"{current}>{text}</a>'
 
-    leaf = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25 5C10 3 3 13 8 22c9 5 19-2 17-17Z"/><path d="m7 26 14-14M13 20l-1-7m1 7 7 1"/></svg>'
+    leaf = '<img src="/favicon-192.png" alt="" width="38" height="38">'
     shop = path.startswith(('products/', 'cart/', 'checkout/', 'complete/', 'orders/')) or path in ('producers/field/', 'producers/orchard/')
     notice = '<div class="sample-banner">購入機能の操作サンプルです。商品・生産者は架空で、注文・課金・発送はありません。</div>' if shop else ''
     robots = 'index,follow' if not path or path.rstrip('/') in policies else 'noindex,follow'
